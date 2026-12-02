@@ -1,0 +1,1289 @@
+spend_row_id,week_start,raw_channel,campaign_id,campaign_name,spend,impressions,clicks,channel,campaign_name_clean
+1,2025-01-01,Paid Search,PAI_1276,PS_AI_Workflows,1887.45,383901,13664,Paid Search,PS_AI_Workflows
+2,2025-01-01,Paid Search,PAI_1276,PS_AI_Workflows,2138.36,203183,7125,Paid Search,PS_AI_Workflows
+3,2025-01-01,LinkedIn Paid,LIN_2201,LI_Midmarket,1913.84,344165,3057,LinkedIn Paid,LI_Midmarket
+4,2025-01-01,LinkedIn Paid,LIN_2201,LI_Midmarket,2347.37,391148,3516,LinkedIn Paid,LI_Midmarket
+5,2025-01-01,paid_social,PAI_9202,PSOC_Productivity,1966.25,339584,4781,Paid Social,PSOC_Productivity
+6,2025-01-01,paid_social,PAI_5951,PSOC_Retarget,1572.01,330399,4614,Paid Social,PSOC_Retarget
+7,2025-01-01,Organic / Content,ORG_4936,SEO_Growth,604.76,98818,2027,Organic / Content,SEO_Growth
+8,2025-01-01,Organic / Content,ORG_4936,SEO_Growth,705.42,72528,1486,Organic / Content,SEO_Growth
+9,2025-01-01,Partner / Referral,PAR_7155,Partner_Agency,405.79,87472,1540,Partner / Referral,Partner_Agency
+10,2025-01-01,Partner / Referral,PAR_4158,Partner_Cloud,782.4,93183,1660,Partner / Referral,Partner_Cloud
+11,2025-01-01,Founder / Exec Network,FOU_2721,Exec_Roundtable,213.62,39578,1004,Founder / Exec Network,Exec_Roundtable
+12,2025-01-01,Founder / Exec Network,FOU_2721,Exec_Roundtable,218.75,32795,805,Founder / Exec Network,Exec_Roundtable
+13,2025-01-01,Webinar / Event,WEB_7068,Webinar_AI_Native,1414.08,258213,3150,Webinar / Event,Webinar_AI_Native
+14,2025-01-01,Webinar / Event,WEB_7068,Webinar_AI_Native,995.75,129856,1550,Webinar / Event,Webinar_AI_Native
+15,2025-01-08,Paid Search,PAI_5881,PS_Analytics,2149.01,350280,12164,Paid Search,PS_Analytics
+16,2025-01-08,Paid Search,PAI_1276,PS_AI_Workflows,1575.56,163200,5809,Paid Search,PS_AI_Workflows
+17,2025-01-08,LinkedIn Paid,LIN_4802,LI_AI_Ops,2176.84,237105,2094,LinkedIn Paid,LI_AI_Ops
+18,2025-01-08,LinkedIn Paid,LIN_4802,LI_AI_Ops,1885.29,218017,1948,LinkedIn Paid,LI_AI_Ops
+19,2025-01-08,paid_social,PAI_5951,PSOC_Retarget,1325.35,251579,3637,Paid Social,PSOC_Retarget
+20,2025-01-08,paid_social,PAI_9202,PSOC_Productivity,1762.21,179134,2484,Paid Social,PSOC_Productivity
+21,2025-01-08,Organic / Content,ORG_3641,Content_AI_Work,537.99,110552,2107,Organic / Content,Content_AI_Work
+22,2025-01-08,Organic / Content,ORG_5464,Thought_Leadership,558.97,118604,2334,Organic / Content,Thought_Leadership
+23,2025-01-08,Partner / Referral,PAR_4158,Partner_Cloud,519.51,82955,1457,Partner / Referral,Partner_Cloud
+24,2025-01-08,Partner / Referral,PAR_8676,Referral_User,745.52,121499,2198,Partner / Referral,Referral_User
+25,2025-01-08,Founder / Exec Network,FOU_7149,Founder_Network,211.15,42664,1037,Founder / Exec Network,Founder_Network
+26,2025-01-08,Founder / Exec Network,FOU_7149,Founder_Network,222.48,30642,760,Founder / Exec Network,Founder_Network
+27,2025-01-08,Webinar / Event,WEB_0047,Conference_Followup,1016.31,160580,1896,Webinar / Event,Conference_Followup
+28,2025-01-08,Webinar / Event,WEB_0047,Conference_Followup,748.16,150062,1774,Webinar / Event,Conference_Followup
+29,2025-01-15,Paid Search,PAI_1749,PS_Brand,1867.69,265100,9380,Paid Search,PS_Brand
+30,2025-01-15,Paid Search,PAI_5881,PS_Analytics,2009.91,324681,11395,Paid Search,PS_Analytics
+31,2025-01-15,LinkedIn Paid,LIN_4802,LI_AI_Ops,1695.36,284584,2509,LinkedIn Paid,LI_AI_Ops
+32,2025-01-15,LinkedIn Paid,LIN_2201,LI_Midmarket,1529.59,321634,2904,LinkedIn Paid,LI_Midmarket
+33,2025-01-15,Instagram Ads,PAI_9336,PSOC_AI_Teams,2019.06,210923,2924,Paid Social,PSOC_AI_Teams
+34,2025-01-15,paid_social,PAI_9336,PSOC_AI_Teams,798.41,137315,1847,Paid Social,PSOC_AI_Teams
+35,2025-01-15,Organic / Content,ORG_3641,Content_AI_Work,615.5,78881,1642,Organic / Content,Content_AI_Work
+36,2025-01-15,Organic / Content,ORG_5464,Thought_Leadership,655.62,136300,2743,Organic / Content,Thought_Leadership
+37,2025-01-15,Partner / Referral,PAR_4158,Partner_Cloud,723.73,135690,2444,Partner / Referral,Partner_Cloud
+38,2025-01-15,Partner / Referral,PAR_8676,Referral_User,620.4,110302,1977,Partner / Referral,Referral_User
+39,2025-01-15,Founder / Exec Network,FOU_2721,Exec_Roundtable,197.43,23791,572,Founder / Exec Network,Exec_Roundtable
+40,2025-01-15,Founder / Exec Network,FOU_7149,Founder_Network,228.54,28847,759,Founder / Exec Network,Founder_Network
+41,2025-01-15,Webinar / Event,WEB_2728,Virtual_Workshop,598.99,106422,1241,Webinar / Event,Virtual_Workshop
+42,2025-01-15,Webinar / Event,WEB_2728,Virtual_Workshop,739.53,158490,1955,Webinar / Event,Virtual_Workshop
+43,2025-01-22,Paid Search,PAI_1276,PS_AI_Workflows,3120.87,397781,13984,Paid Search,PS_AI_Workflows
+44,2025-01-22,Paid Search,PAI_5881,PS_Analytics,2825.93,618253,21492,Paid Search,PS_Analytics
+45,2025-01-22,LinkedIn Paid,LIN_2201,LI_Midmarket,1048.15,131586,1187,LinkedIn Paid,LI_Midmarket
+46,2025-01-22,LinkedIn Paid,LIN_4802,LI_AI_Ops,1416.11,228158,2083,LinkedIn Paid,LI_AI_Ops
+47,2025-01-22,Instagram Ads,PAI_5951,psoc_retarget,1873.91,263255,3668,Paid Social,psoc_retarget
+48,2025-01-22,Facebook Ads,PAI_9202,PSOC_Productivity,1159.49,200301,2765,Paid Social,PSOC_Productivity
+49,2025-01-22,Organic / Content,ORG_3641,Content_AI_Work,684.15,117219,2469,Organic / Content,Content_AI_Work
+50,2025-01-22,Organic / Content,ORG_3641,Content_AI_Work,774.36,157085,3139,Organic / Content,Content_AI_Work
+51,2025-01-22,Partner / Referral,PAR_8676,Referral_User,491.11,54895,962,Partner / Referral,Referral_User
+52,2025-01-22,Partner / Referral,PAR_7155,Partner_Agency,515.36,79159,1461,Partner / Referral,Partner_Agency
+53,2025-01-22,Founder / Exec Network,FOU_7149,Founder_Network,173.8,24699,582,Founder / Exec Network,Founder_Network
+54,2025-01-22,Founder / Exec Network,FOU_7149,Founder_Network,212.85,29625,762,Founder / Exec Network,Founder_Network
+55,2025-01-22,Webinar / Event,WEB_7068,Webinar_AI_Native,840.9,88616,1062,Webinar / Event,Webinar_AI_Native
+56,2025-01-22,Webinar / Event,WEB_7068,Webinar_AI_Native,1099.96,226568,2763,Webinar / Event,Webinar_AI_Native
+57,2025-01-29,Paid Search,PAI_1749,PS_Brand,1930.63,419438,14692,Paid Search,PS_Brand
+58,2025-01-29,Paid Search,PAI_1276,PS_AI_Workflows,1569.6,291026,10134,Paid Search,PS_AI_Workflows
+59,2025-01-29,LinkedIn Paid,LIN_2201,LI_Midmarket,1682.14,289543,2680,LinkedIn Paid,LI_Midmarket
+60,2025-01-29,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1239.31,164390,1482,LinkedIn Paid,LI_Product_Leaders
+61,2025-01-29,Instagram Ads,PAI_9202,PSOC_Productivity,1889.0,352989,5039,Paid Social,PSOC_Productivity
+62,2025-01-29,paid_social,PAI_9336,PSOC_AI_Teams,1317.21,257766,3565,Paid Social,PSOC_AI_Teams
+63,2025-01-29,Organic / Content,ORG_4936,SEO_Growth,744.22,152487,3029,Organic / Content,SEO_Growth
+64,2025-01-29,Organic / Content,ORG_3641,Content_AI_Work,584.86,82663,1695,Organic / Content,Content_AI_Work
+65,2025-01-29,Partner / Referral,PAR_8676,Referral_User,454.62,64996,1143,Partner / Referral,Referral_User
+66,2025-01-29,Partner / Referral,PAR_8676,Referral_User,614.48,69365,1224,Partner / Referral,Referral_User
+67,2025-01-29,Founder / Exec Network,FOU_7149,Founder_Network,175.35,28361,727,Founder / Exec Network,Founder_Network
+68,2025-01-29,Founder / Exec Network,FOU_7149,Founder_Network,221.85,20467,522,Founder / Exec Network,Founder_Network
+69,2025-01-29,Webinar / Event,WEB_0047,Conference_Followup,781.85,129537,1611,Webinar / Event,Conference_Followup
+70,2025-01-29,Webinar / Event,WEB_2728,Virtual_Workshop,695.33,136405,1681,Webinar / Event,Virtual_Workshop
+71,2025-02-05,Paid Search,PAI_5881,PS_Analytics,2176.75,263792,9133,Paid Search,PS_Analytics
+72,2025-02-05,Paid Search,PAI_1749,PS_Brand,2958.8,359885,12564,Paid Search,PS_Brand
+73,2025-02-05,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1106.89,223409,1985,LinkedIn Paid,LI_Product_Leaders
+74,2025-02-05,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1854.37,387236,3493,LinkedIn Paid,LI_Product_Leaders
+75,2025-02-05,paid_social,PAI_5951,PSOC-Retarget,2130.25,180102,2499,Paid Social,PSOC_Retarget
+76,2025-02-05,paid_social,PAI_9202,PSOC_Productivity,1338.16,271850,3831,Paid Social,PSOC_Productivity
+77,2025-02-05,Organic / Content,ORG_5464,Thought_Leadership,612.19,73729,1492,Organic / Content,Thought_Leadership
+78,2025-02-05,Organic / Content,ORG_5464,Thought_Leadership,623.16,73544,1466,Organic / Content,Thought_Leadership
+79,2025-02-05,Partner / Referral,PAR_7155,Partner_Agency,603.95,103746,1815,Partner / Referral,Partner_Agency
+80,2025-02-05,Partner / Referral,PAR_7155,Partner_Agency,519.76,74527,1325,Partner / Referral,Partner_Agency
+81,2025-02-05,Founder / Exec Network,FOU_7149,Founder_Network,222.9,39458,1004,Founder / Exec Network,Founder_Network
+82,2025-02-05,Founder / Exec Network,FOU_7149,Founder_Network,218.55,22535,576,Founder / Exec Network,Founder_Network
+83,2025-02-05,Webinar / Event,WEB_2728,Virtual_Workshop,1050.61,96350,1192,Webinar / Event,Virtual_Workshop
+84,2025-02-05,Webinar / Event,WEB_7068,Webinar_AI_Native,1041.92,118199,1358,Webinar / Event,Webinar_AI_Native
+85,2025-02-12,Paid Search,PAI_1749,PS_Brand,2125.97,171236,5842,Paid Search,PS_Brand
+86,2025-02-12,Paid Search,PAI_1749,PS_Brand,1548.14,265547,9275,Paid Search,PS_Brand
+87,2025-02-12,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1761.33,160027,1484,LinkedIn Paid,LI_Product_Leaders
+88,2025-02-12,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1631.27,353226,3264,LinkedIn Paid,LI_Product_Leaders
+89,2025-02-12,Instagram Ads,PAI_9202,PSOC_Productivity,2074.08,178108,2480,Paid Social,PSOC_Productivity
+90,2025-02-12,Facebook Ads,PAI_9336,PSOC_AI_Teams,1969.55,167698,2274,Paid Social,PSOC_AI_Teams
+91,2025-02-12,Organic / Content,ORG_5464,Thought_Leadership,772.0,64914,1276,Organic / Content,Thought_Leadership
+92,2025-02-12,Organic / Content,ORG_5464,Thought_Leadership,614.7,125721,2494,Organic / Content,Thought_Leadership
+93,2025-02-12,Partner / Referral,PAR_4158,Partner_Cloud,574.37,115978,2106,Partner / Referral,Partner_Cloud
+94,2025-02-12,Partner / Referral,PAR_4158,Partner_Cloud,527.48,102873,1874,Partner / Referral,Partner_Cloud
+95,2025-02-12,Founder / Exec Network,FOU_7149,Founder_Network,203.71,24075,577,Founder / Exec Network,Founder_Network
+96,2025-02-12,Founder / Exec Network,FOU_2721,Exec_Roundtable,191.96,22950,585,Founder / Exec Network,Exec_Roundtable
+97,2025-02-12,Webinar / Event,WEB_0047,Conference_Followup,579.72,119067,1394,Webinar / Event,Conference_Followup
+98,2025-02-12,Webinar / Event,WEB_2728,Virtual_Workshop,1049.47,84345,1023,Webinar / Event,Virtual_Workshop
+99,2025-02-19,Paid Search,PAI_1276,PS_AI_Workflows,2236.18,455941,16017,Paid Search,PS_AI_Workflows
+100,2025-02-19,Paid Search,PAI_5881,PS_Analytics,1753.38,277784,9872,Paid Search,PS_Analytics
+101,2025-02-19,LinkedIn Paid,LIN_4802,LI_AI_Ops,1774.57,367219,3334,LinkedIn Paid,LI_AI_Ops
+102,2025-02-19,LinkedIn Paid,LIN_2201,LI_Midmarket,1288.53,259311,2326,LinkedIn Paid,LI_Midmarket
+103,2025-02-19,paid_social,PAI_5951,PSOC-Retarget,1655.48,319194,4627,Paid Social,PSOC_Retarget
+104,2025-02-19,Instagram Ads,PAI_9202,PSOC_Productivity,1236.9,107081,1464,Paid Social,PSOC_Productivity
+105,2025-02-19,Organic / Content,ORG_3641,Content_AI_Work,771.72,86257,1679,Organic / Content,Content_AI_Work
+106,2025-02-19,Organic / Content,ORG_5464,Thought_Leadership,659.38,109298,2170,Organic / Content,Thought_Leadership
+107,2025-02-19,Partner / Referral,PAR_4158,Partner_Cloud,513.73,86276,1585,Partner / Referral,Partner_Cloud
+108,2025-02-19,Partner / Referral,PAR_7155,Partner_Agency,487.58,40128,703,Partner / Referral,Partner_Agency
+109,2025-02-19,Founder / Exec Network,FOU_7149,Founder_Network,238.49,46835,1109,Founder / Exec Network,Founder_Network
+110,2025-02-19,Founder / Exec Network,FOU_2721,Exec_Roundtable,242.63,30570,750,Founder / Exec Network,Exec_Roundtable
+111,2025-02-19,Webinar / Event,WEB_0047,Conference_Followup,1489.7,233219,2805,Webinar / Event,Conference_Followup
+112,2025-02-19,Webinar / Event,WEB_2728,Virtual_Workshop,759.65,87276,1063,Webinar / Event,Virtual_Workshop
+113,2025-02-26,Paid Search,PAI_1749,PS_Brand,1832.92,254320,8797,Paid Search,PS_Brand
+114,2025-02-26,Paid Search,PAI_1276,PS_AI_Workflows,1682.29,303068,10547,Paid Search,PS_AI_Workflows
+115,2025-02-26,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1597.98,224093,2046,LinkedIn Paid,LI_Product_Leaders
+116,2025-02-26,LinkedIn Paid,LIN_4802,LI_AI_Ops,1535.85,126592,1072,LinkedIn Paid,LI_AI_Ops
+117,2025-02-26,Paid Social,PAI_9202,PSOC_Productivity,1479.06,289417,3970,Paid Social,PSOC_Productivity
+118,2025-02-26,Meta Paid,PAI_9336,PSOC_AI_Teams,1574.79,157197,2212,Paid Social,PSOC_AI_Teams
+119,2025-02-26,Organic / Content,ORG_5464,Thought_Leadership,660.64,70802,1462,Organic / Content,Thought_Leadership
+120,2025-02-26,Organic / Content,ORG_4936,SEO_Growth,841.62,116240,2329,Organic / Content,SEO_Growth
+121,2025-02-26,Partner / Referral,PAR_7155,Partner_Agency,602.54,130011,2269,Partner / Referral,Partner_Agency
+122,2025-02-26,Partner / Referral,PAR_4158,Partner_Cloud,530.74,100352,1847,Partner / Referral,Partner_Cloud
+123,2025-02-26,Founder / Exec Network,FOU_7149,Founder_Network,227.73,24313,631,Founder / Exec Network,Founder_Network
+124,2025-02-26,Founder / Exec Network,FOU_2721,Exec_Roundtable,202.16,22717,592,Founder / Exec Network,Exec_Roundtable
+125,2025-02-26,Webinar / Event,WEB_2728,Virtual_Workshop,1025.33,123115,1428,Webinar / Event,Virtual_Workshop
+126,2025-02-26,Webinar / Event,WEB_2728,Virtual_Workshop,787.41,92553,1040,Webinar / Event,Virtual_Workshop
+127,2025-03-05,Paid Search,PAI_1749,PS_Brand,1812.35,327665,11399,Paid Search,PS_Brand
+128,2025-03-05,Paid Search,PAI_5881,PS_Analytics,2082.87,188801,6641,Paid Search,PS_Analytics
+129,2025-03-05,LinkedIn Paid,LIN_4802,LI_AI_Ops,2540.13,511578,4695,LinkedIn Paid,LI_AI_Ops
+130,2025-03-05,LinkedIn Paid,LIN_4802,LI_AI_Ops,2440.69,224947,1945,LinkedIn Paid,LI_AI_Ops
+131,2025-03-05,Instagram Ads,PAI_9336,PSOC_AI_Teams,2410.67,314979,4446,Paid Social,PSOC_AI_Teams
+132,2025-03-05,Paid Social,PAI_9336,PSOC_AI_Teams,1492.3,154436,2086,Paid Social,PSOC_AI_Teams
+133,2025-03-05,Organic / Content,ORG_4936,SEO_Growth,654.08,131952,2656,Organic / Content,SEO_Growth
+134,2025-03-05,Organic / Content,ORG_3641,Content_AI_Work,681.56,145862,2960,Organic / Content,Content_AI_Work
+135,2025-03-05,Partner / Referral,PAR_8676,Referral_User,623.32,65232,1168,Partner / Referral,Referral_User
+136,2025-03-05,Partner / Referral,PAR_7155,Partner_Agency,651.81,108178,1934,Partner / Referral,Partner_Agency
+137,2025-03-05,Founder / Exec Network,FOU_2721,Exec_Roundtable,235.43,47870,1205,Founder / Exec Network,Exec_Roundtable
+138,2025-03-05,Founder / Exec Network,FOU_2721,Exec_Roundtable,205.84,45100,1075,Founder / Exec Network,Exec_Roundtable
+139,2025-03-05,Webinar / Event,WEB_0047,Conference_Followup,1146.71,151257,1790,Webinar / Event,Conference_Followup
+140,2025-03-05,Webinar / Event,WEB_7068,Webinar_AI_Native,743.94,100039,1219,Webinar / Event,Webinar_AI_Native
+141,2025-03-12,Paid Search,PAI_1276,PS_AI_Workflows,2589.21,567357,19922,Paid Search,PS_AI_Workflows
+142,2025-03-12,Paid Search,PAI_1749,PS_Brand,2105.11,239385,8292,Paid Search,PS_Brand
+143,2025-03-12,LinkedIn Paid,LIN_4802,LI_AI_Ops,2702.05,545811,4714,LinkedIn Paid,LI_AI_Ops
+144,2025-03-12,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1701.03,263330,2333,LinkedIn Paid,LI_Product_Leaders
+145,2025-03-12,Instagram Ads,PAI_9336,PSOC_AI_Teams,1381.65,211228,2953,Paid Social,PSOC_AI_Teams
+146,2025-03-12,paid_social,PAI_9202,PSOC_Productivity,1855.07,380806,5348,Paid Social,PSOC_Productivity
+147,2025-03-12,Organic / Content,ORG_5464,Thought_Leadership,758.46,132404,2679,Organic / Content,Thought_Leadership
+148,2025-03-12,Organic / Content,ORG_5464,Thought_Leadership,823.98,139068,2739,Organic / Content,Thought_Leadership
+149,2025-03-12,Partner / Referral,PAR_4158,Partner_Cloud,514.78,43593,766,Partner / Referral,Partner_Cloud
+150,2025-03-12,Partner / Referral,PAR_7155,Partner_Agency,488.87,91223,1642,Partner / Referral,Partner_Agency
+151,2025-03-12,Founder / Exec Network,FOU_2721,Exec_Roundtable,196.91,38399,943,Founder / Exec Network,Exec_Roundtable
+152,2025-03-12,Founder / Exec Network,FOU_2721,Exec_Roundtable,222.8,20829,496,Founder / Exec Network,Exec_Roundtable
+153,2025-03-12,Webinar / Event,WEB_2728,Virtual_Workshop,774.83,100198,1216,Webinar / Event,Virtual_Workshop
+154,2025-03-12,Webinar / Event,WEB_7068,Webinar_AI_Native,780.55,169892,1985,Webinar / Event,Webinar_AI_Native
+155,2025-03-19,Paid Search,PAI_1276,PS_AI_Workflows,2473.46,525738,18435,Paid Search,PS_AI_Workflows
+156,2025-03-19,Paid Search,PAI_5881,PS_Analytics,2267.98,312740,10898,Paid Search,PS_Analytics
+157,2025-03-19,LinkedIn Paid,LIN_4802,LI_AI_Ops,817.72,152896,1337,LinkedIn Paid,LI_AI_Ops
+158,2025-03-19,LinkedIn Paid,LIN_2201,LI_Midmarket,1572.24,273948,2470,LinkedIn Paid,LI_Midmarket
+159,2025-03-19,Instagram Ads,PAI_5951,PSOC_Retarget,1175.99,173440,2435,Paid Social,PSOC_Retarget
+160,2025-03-19,Meta Paid,PAI_5951,PSOC_Retarget,1652.78,163538,2246,Paid Social,PSOC_Retarget
+161,2025-03-19,Organic / Content,ORG_5464,Thought_Leadership,636.7,120277,2412,Organic / Content,Thought_Leadership
+162,2025-03-19,Organic / Content,ORG_5464,Thought_Leadership,535.01,113488,2258,Organic / Content,Thought_Leadership
+163,2025-03-19,Partner / Referral,PAR_4158,Partner_Cloud,574.18,81864,1434,Partner / Referral,Partner_Cloud
+164,2025-03-19,Partner / Referral,PAR_8676,Referral_User,523.62,92820,1681,Partner / Referral,Referral_User
+165,2025-03-19,Founder / Exec Network,FOU_7149,Founder_Network,191.38,23072,578,Founder / Exec Network,Founder_Network
+166,2025-03-19,Founder / Exec Network,FOU_7149,Founder_Network,194.21,33776,825,Founder / Exec Network,Founder_Network
+167,2025-03-19,Webinar / Event,WEB_2728,Virtual_Workshop,980.83,104489,1244,Webinar / Event,Virtual_Workshop
+168,2025-03-19,Webinar / Event,WEB_7068,Webinar_AI_Native,954.55,189058,2202,Webinar / Event,Webinar_AI_Native
+169,2025-03-26,Paid Search,PAI_1276,PS_AI_Workflows,2268.02,358110,12594,Paid Search,PS_AI_Workflows
+170,2025-03-26,Paid Search,PAI_1749,PS_Brand,2197.29,338304,11796,Paid Search,PS_Brand
+171,2025-03-26,LinkedIn Paid,LIN_2201,LI_Midmarket,1613.15,261396,2294,LinkedIn Paid,LI_Midmarket
+172,2025-03-26,LinkedIn Paid,LIN_4802,LI_AI_Ops,1698.86,270816,2414,LinkedIn Paid,LI_AI_Ops
+173,2025-03-26,Facebook Ads,PAI_9336,PSOC_AI_Teams,1662.1,160386,2327,Paid Social,PSOC_AI_Teams
+174,2025-03-26,Meta Paid,PAI_5951,PSOC_Retarget,1276.55,226513,3208,Paid Social,PSOC_Retarget
+175,2025-03-26,Organic / Content,ORG_4936,SEO_Growth,748.07,105046,2129,Organic / Content,SEO_Growth
+176,2025-03-26,Organic / Content,ORG_5464,Thought_Leadership,872.68,82480,1679,Organic / Content,Thought_Leadership
+177,2025-03-26,Partner / Referral,PAR_4158,Partner_Cloud,476.68,87658,1583,Partner / Referral,Partner_Cloud
+178,2025-03-26,Partner / Referral,PAR_8676,Referral_User,452.85,83637,1582,Partner / Referral,Referral_User
+179,2025-03-26,Founder / Exec Network,FOU_2721,Exec_Roundtable,235.72,20519,483,Founder / Exec Network,Exec_Roundtable
+180,2025-03-26,Founder / Exec Network,FOU_7149,Founder_Network,274.67,24821,622,Founder / Exec Network,Founder_Network
+181,2025-03-26,Webinar / Event,WEB_7068,Webinar_AI_Native,1217.73,130113,1567,Webinar / Event,Webinar_AI_Native
+182,2025-03-26,Webinar / Event,WEB_0047,Conference_Followup,818.31,125761,1516,Webinar / Event,Conference_Followup
+183,2025-04-02,Paid Search,PAI_5881,PS_Analytics,2462.5,260997,9106,Paid Search,PS_Analytics
+184,2025-04-02,Paid Search,PAI_1276,PS_AI_Workflows,2568.33,257531,8964,Paid Search,PS_AI_Workflows
+185,2025-04-02,LinkedIn Paid,LIN_2201,LI_Midmarket,1302.31,219663,1864,LinkedIn Paid,LI_Midmarket
+186,2025-04-02,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1895.71,277059,2571,LinkedIn Paid,LI_Product_Leaders
+187,2025-04-02,Paid Social,PAI_9336,PSOC_AI_Teams,1618.37,214800,2986,Paid Social,PSOC_AI_Teams
+188,2025-04-02,Meta Paid,PAI_5951,PSOC_Retarget,1810.76,195238,2772,Paid Social,PSOC_Retarget
+189,2025-04-02,Organic / Content,ORG_5464,Thought_Leadership,518.06,81349,1627,Organic / Content,Thought_Leadership
+190,2025-04-02,Organic / Content,ORG_3641,Content_AI_Work,681.6,68548,1369,Organic / Content,Content_AI_Work
+191,2025-04-02,Partner / Referral,PAR_8676,Referral_User,541.69,116812,2166,Partner / Referral,Referral_User
+192,2025-04-02,Partner / Referral,PAR_8676,Referral_User,563.1,115237,2059,Partner / Referral,Referral_User
+193,2025-04-02,Founder / Exec Network,FOU_2721,Exec_Roundtable,237.54,26244,673,Founder / Exec Network,Exec_Roundtable
+194,2025-04-02,Founder / Exec Network,FOU_7149,Founder_Network,210.51,34184,822,Founder / Exec Network,Founder_Network
+195,2025-04-02,Webinar / Event,WEB_2728,Virtual_Workshop,544.24,58516,707,Webinar / Event,Virtual_Workshop
+196,2025-04-02,Webinar / Event,WEB_7068,Webinar_AI_Native,1069.91,136045,1621,Webinar / Event,Webinar_AI_Native
+197,2025-04-09,Paid Search,PAI_5881,PS_Analytics,2460.84,216281,7565,Paid Search,PS_Analytics
+198,2025-04-09,Paid Search,PAI_1749,PS_Brand,2431.97,210493,7420,Paid Search,PS_Brand
+199,2025-04-09,LinkedIn Paid,LIN_4802,LI_AI_Ops,2071.16,326855,2978,LinkedIn Paid,LI_AI_Ops
+200,2025-04-09,LinkedIn Paid,LIN_2201,LI_Midmarket,1796.39,174071,1553,LinkedIn Paid,LI_Midmarket
+201,2025-04-09,Meta Paid,PAI_9202,PSOC_Productivity,2286.16,497960,6871,Paid Social,PSOC_Productivity
+202,2025-04-09,Facebook Ads,PAI_9336,PSOC_AI_Teams,1465.76,208976,2890,Paid Social,PSOC_AI_Teams
+203,2025-04-09,Organic / Content,ORG_3641,Content_AI_Work,712.95,71775,1432,Organic / Content,Content_AI_Work
+204,2025-04-09,Organic / Content,ORG_3641,Content_AI_Work,657.59,143356,2812,Organic / Content,Content_AI_Work
+205,2025-04-09,Partner / Referral,PAR_7155,Partner_Agency,636.48,103472,1853,Partner / Referral,Partner_Agency
+206,2025-04-09,Partner / Referral,PAR_8676,Referral_User,675.69,76708,1419,Partner / Referral,Referral_User
+207,2025-04-09,Founder / Exec Network,FOU_2721,Exec_Roundtable,234.71,45586,1146,Founder / Exec Network,Exec_Roundtable
+208,2025-04-09,Founder / Exec Network,FOU_7149,Founder_Network,226.68,47352,1199,Founder / Exec Network,Founder_Network
+209,2025-04-09,Webinar / Event,WEB_0047,Conference_Followup,714.92,116081,1313,Webinar / Event,Conference_Followup
+210,2025-04-09,Webinar / Event,WEB_0047,Conference_Followup,774.9,64043,753,Webinar / Event,Conference_Followup
+211,2025-04-16,Paid Search,PAI_5881,PS_Analytics,2168.29,272905,9419,Paid Search,PS_Analytics
+212,2025-04-16,Paid Search,PAI_1276,PS_AI_Workflows,2829.6,311825,10772,Paid Search,PS_AI_Workflows
+213,2025-04-16,LinkedIn Paid,LIN_2201,LI_Midmarket,1762.87,266927,2400,LinkedIn Paid,LI_Midmarket
+214,2025-04-16,LinkedIn Paid,LIN_4802,LI_AI_Ops,1638.0,233784,2098,LinkedIn Paid,LI_AI_Ops
+215,2025-04-16,Paid Social,PAI_9202,PSOC_Productivity,2151.96,371762,5232,Paid Social,PSOC_Productivity
+216,2025-04-16,Facebook Ads,PAI_5951,PSOC-Retarget,1928.61,335674,4631,Paid Social,PSOC_Retarget
+217,2025-04-16,Organic / Content,ORG_3641,Content_AI_Work,674.49,70957,1473,Organic / Content,Content_AI_Work
+218,2025-04-16,Organic / Content,ORG_4936,SEO_Growth,720.55,72563,1438,Organic / Content,SEO_Growth
+219,2025-04-16,Partner / Referral,PAR_4158,Partner_Cloud,632.68,108372,1950,Partner / Referral,Partner_Cloud
+220,2025-04-16,Partner / Referral,PAR_8676,Referral_User,601.23,54499,1022,Partner / Referral,Referral_User
+221,2025-04-16,Founder / Exec Network,FOU_2721,Exec_Roundtable,236.69,38641,964,Founder / Exec Network,Exec_Roundtable
+222,2025-04-16,Founder / Exec Network,FOU_7149,Founder_Network,193.43,19219,528,Founder / Exec Network,Founder_Network
+223,2025-04-16,Webinar / Event,WEB_2728,Virtual_Workshop,844.79,185355,2254,Webinar / Event,Virtual_Workshop
+224,2025-04-16,Webinar / Event,WEB_2728,Virtual_Workshop,633.83,119154,1432,Webinar / Event,Virtual_Workshop
+225,2025-04-23,Paid Search,PAI_1749,PS_Brand,1945.18,362724,12502,Paid Search,PS_Brand
+226,2025-04-23,Paid Search,PAI_5881,PS_Analytics,1999.47,263595,9194,Paid Search,PS_Analytics
+227,2025-04-23,LinkedIn Paid,LIN_2201,LI_Midmarket,1968.64,232095,2014,LinkedIn Paid,LI_Midmarket
+228,2025-04-23,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1381.61,249824,2237,LinkedIn Paid,LI_Product_Leaders
+229,2025-04-23,Instagram Ads,PAI_9202,PSOC_Productivity,967.0,208461,2912,Paid Social,PSOC_Productivity
+230,2025-04-23,paid_social,PAI_5951,PSOC_Retarget,1499.28,234625,3281,Paid Social,PSOC_Retarget
+231,2025-04-23,Organic / Content,ORG_5464,Thought_Leadership,824.48,167389,3419,Organic / Content,Thought_Leadership
+232,2025-04-23,Organic / Content,ORG_5464,Thought_Leadership,718.91,112016,2235,Organic / Content,Thought_Leadership
+233,2025-04-23,Partner / Referral,PAR_7155,Partner_Agency,618.8,98625,1749,Partner / Referral,Partner_Agency
+234,2025-04-23,Partner / Referral,PAR_4158,Partner_Cloud,489.55,40849,759,Partner / Referral,Partner_Cloud
+235,2025-04-23,Founder / Exec Network,FOU_2721,Exec_Roundtable,244.35,26383,656,Founder / Exec Network,Exec_Roundtable
+236,2025-04-23,Founder / Exec Network,FOU_2721,Exec_Roundtable,206.21,43248,1124,Founder / Exec Network,Exec_Roundtable
+237,2025-04-23,Webinar / Event,WEB_2728,Virtual_Workshop,892.88,92017,1083,Webinar / Event,Virtual_Workshop
+238,2025-04-23,Webinar / Event,WEB_0047,Conference_Followup,1002.31,142225,1748,Webinar / Event,Conference_Followup
+239,2025-04-30,Paid Search,PAI_1749,PS_Brand,2097.32,460232,16028,Paid Search,PS_Brand
+240,2025-04-30,Paid Search,PAI_5881,PS_Analytics,2837.2,237312,8475,Paid Search,PS_Analytics
+241,2025-04-30,LinkedIn Paid,LIN_2201,LI_Midmarket,1923.42,295281,2645,LinkedIn Paid,LI_Midmarket
+242,2025-04-30,LinkedIn Paid,LIN_4802,LI_AI_Ops,1658.33,248772,2321,LinkedIn Paid,LI_AI_Ops
+243,2025-04-30,paid_social,PAI_9202,PSOC_Productivity,1191.34,228466,3258,Paid Social,PSOC_Productivity
+244,2025-04-30,Facebook Ads,PAI_5951,PSOC_Retarget,1158.88,105656,1444,Paid Social,PSOC_Retarget
+245,2025-04-30,Organic / Content,ORG_3641,Content_AI_Work,806.14,72747,1470,Organic / Content,Content_AI_Work
+246,2025-04-30,Organic / Content,ORG_5464,Thought_Leadership,679.02,80982,1597,Organic / Content,Thought_Leadership
+247,2025-04-30,Partner / Referral,PAR_4158,Partner_Cloud,464.26,88836,1600,Partner / Referral,Partner_Cloud
+248,2025-04-30,Partner / Referral,PAR_7155,Partner_Agency,536.98,67080,1230,Partner / Referral,Partner_Agency
+249,2025-04-30,Founder / Exec Network,FOU_2721,Exec_Roundtable,205.84,23084,576,Founder / Exec Network,Exec_Roundtable
+250,2025-04-30,Founder / Exec Network,FOU_2721,Exec_Roundtable,206.3,36453,895,Founder / Exec Network,Exec_Roundtable
+251,2025-04-30,Webinar / Event,WEB_7068,Webinar_AI_Native,981.28,134718,1633,Webinar / Event,Webinar_AI_Native
+252,2025-04-30,Webinar / Event,WEB_2728,Virtual_Workshop,400.05,60640,728,Webinar / Event,Virtual_Workshop
+253,2025-05-07,Paid Search,PAI_1749,PS_Brand,2792.76,252250,8789,Paid Search,PS_Brand
+254,2025-05-07,Paid Search,PAI_5881,PS_Analytics,2527.62,395888,13805,Paid Search,PS_Analytics
+255,2025-05-07,LinkedIn Paid,LIN_2201,LI_Midmarket,1276.37,254054,2316,LinkedIn Paid,LI_Midmarket
+256,2025-05-07,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2121.36,433751,3844,LinkedIn Paid,LI_Product_Leaders
+257,2025-05-07,Facebook Ads,PAI_5951,PSOC_Retarget,2254.76,350897,4907,Paid Social,PSOC_Retarget
+258,2025-05-07,Meta Paid,PAI_9336,PSOC_AI_Teams,1169.86,179467,2564,Paid Social,PSOC_AI_Teams
+259,2025-05-07,Organic / Content,ORG_4936,SEO_Growth,777.71,147267,2952,Organic / Content,SEO_Growth
+260,2025-05-07,Organic / Content,ORG_3641,Content_AI_Work,641.85,126052,2520,Organic / Content,Content_AI_Work
+261,2025-05-07,Partner / Referral,PAR_7155,Partner_Agency,399.06,71797,1256,Partner / Referral,Partner_Agency
+262,2025-05-07,Partner / Referral,PAR_8676,Referral_User,470.24,57212,1012,Partner / Referral,Referral_User
+263,2025-05-07,Founder / Exec Network,FOU_2721,Exec_Roundtable,192.03,20489,507,Founder / Exec Network,Exec_Roundtable
+264,2025-05-07,Founder / Exec Network,FOU_2721,Exec_Roundtable,201.68,43537,1087,Founder / Exec Network,Exec_Roundtable
+265,2025-05-07,Webinar / Event,WEB_7068,Webinar_AI_Native,583.83,96341,1167,Webinar / Event,Webinar_AI_Native
+266,2025-05-07,Webinar / Event,WEB_7068,Webinar_AI_Native,751.18,68859,873,Webinar / Event,Webinar_AI_Native
+267,2025-05-14,Paid Search,PAI_5881,PS_Analytics,2514.76,474675,16531,Paid Search,PS_Analytics
+268,2025-05-14,Paid Search,PAI_5881,PS_Analytics,1880.08,311767,10959,Paid Search,PS_Analytics
+269,2025-05-14,LinkedIn Paid,LIN_4802,LI_AI_Ops,1761.22,284878,2545,LinkedIn Paid,LI_AI_Ops
+270,2025-05-14,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1780.85,307463,2826,LinkedIn Paid,LI_Product_Leaders
+271,2025-05-14,Facebook Ads,PAI_9336,PSOC_AI_Teams,1110.31,124489,1716,Paid Social,PSOC_AI_Teams
+272,2025-05-14,Meta Paid,PAI_5951,PSOC_Retarget,1735.96,171606,2417,Paid Social,PSOC_Retarget
+273,2025-05-14,Organic / Content,ORG_4936,SEO_Growth,761.72,109965,2280,Organic / Content,SEO_Growth
+274,2025-05-14,Organic / Content,ORG_4936,SEO_Growth,771.45,140280,2795,Organic / Content,SEO_Growth
+275,2025-05-14,Partner / Referral,PAR_7155,Partner_Agency,585.97,62735,1105,Partner / Referral,Partner_Agency
+276,2025-05-14,Partner / Referral,PAR_7155,Partner_Agency,533.86,67414,1279,Partner / Referral,Partner_Agency
+277,2025-05-14,Founder / Exec Network,FOU_7149,Founder_Network,195.46,34774,831,Founder / Exec Network,Founder_Network
+278,2025-05-14,Founder / Exec Network,FOU_7149,Founder_Network,215.26,25614,614,Founder / Exec Network,Founder_Network
+279,2025-05-14,Webinar / Event,WEB_7068,Webinar_AI_Native,732.07,135649,1585,Webinar / Event,Webinar_AI_Native
+280,2025-05-14,Webinar / Event,WEB_0047,Conference_Followup,883.98,85557,1005,Webinar / Event,Conference_Followup
+281,2025-05-21,Paid Search,PAI_1749,PS_Brand,1380.76,202077,7059,Paid Search,PS_Brand
+282,2025-05-21,Paid Search,PAI_5881,PS_Analytics,2342.43,513724,18004,Paid Search,PS_Analytics
+283,2025-05-21,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2023.41,308260,2764,LinkedIn Paid,LI_Product_Leaders
+284,2025-05-21,LinkedIn Paid,LIN_4802,LI_AI_Ops,1324.32,257458,2253,LinkedIn Paid,LI_AI_Ops
+285,2025-05-21,Meta Paid,PAI_9336,PSOC_AI_Teams,1220.33,101948,1365,Paid Social,PSOC_AI_Teams
+286,2025-05-21,paid_social,PAI_5951,PSOC_Retarget,1274.38,153752,2231,Paid Social,PSOC_Retarget
+287,2025-05-21,Organic / Content,ORG_5464,Thought_Leadership,695.71,58910,1156,Organic / Content,Thought_Leadership
+288,2025-05-21,Organic / Content,ORG_3641,Content_AI_Work,629.5,117642,2361,Organic / Content,Content_AI_Work
+289,2025-05-21,Partner / Referral,PAR_4158,Partner_Cloud,591.61,66687,1245,Partner / Referral,Partner_Cloud
+290,2025-05-21,Partner / Referral,PAR_7155,Partner_Agency,525.99,42814,759,Partner / Referral,Partner_Agency
+291,2025-05-21,Founder / Exec Network,FOU_2721,Exec_Roundtable,228.13,18607,493,Founder / Exec Network,Exec_Roundtable
+292,2025-05-21,Founder / Exec Network,FOU_2721,Exec_Roundtable,244.49,46890,1227,Founder / Exec Network,Exec_Roundtable
+293,2025-05-21,Webinar / Event,WEB_0047,Conference_Followup,820.78,72785,878,Webinar / Event,Conference_Followup
+294,2025-05-21,Webinar / Event,WEB_0047,Conference_Followup,922.01,135968,1646,Webinar / Event,Conference_Followup
+295,2025-05-28,Paid Search,PAI_5881,PS_Analytics,2623.02,387760,13722,Paid Search,PS_Analytics
+296,2025-05-28,Paid Search,PAI_1749,PS_Brand,2540.76,327387,11393,Paid Search,PS_Brand
+297,2025-05-28,LinkedIn Paid,LIN_2201,LI_Midmarket,2093.35,305899,2743,LinkedIn Paid,LI_Midmarket
+298,2025-05-28,LinkedIn Paid,LIN_4802,LI_AI_Ops,2459.55,207976,1931,LinkedIn Paid,LI_AI_Ops
+299,2025-05-28,Facebook Ads,PAI_9336,PSOC_AI_Teams,1999.22,233167,3322,Paid Social,PSOC_AI_Teams
+300,2025-05-28,Meta Paid,PAI_5951,PSOC_Retarget,1128.11,189792,2639,Paid Social,PSOC_Retarget
+301,2025-05-28,Organic / Content,ORG_5464,Thought_Leadership,703.9,69620,1451,Organic / Content,Thought_Leadership
+302,2025-05-28,Organic / Content,ORG_4936,SEO_Growth,745.51,107043,2085,Organic / Content,SEO_Growth
+303,2025-05-28,Partner / Referral,PAR_4158,Partner_Cloud,475.12,99558,1693,Partner / Referral,Partner_Cloud
+304,2025-05-28,Partner / Referral,PAR_8676,Referral_User,637.31,100748,1840,Partner / Referral,Referral_User
+305,2025-05-28,Founder / Exec Network,FOU_7149,Founder_Network,249.97,48061,1244,Founder / Exec Network,Founder_Network
+306,2025-05-28,Founder / Exec Network,FOU_2721,Exec_Roundtable,198.81,38807,934,Founder / Exec Network,Exec_Roundtable
+307,2025-05-28,Webinar / Event,WEB_2728,Virtual_Workshop,1056.27,199142,2373,Webinar / Event,Virtual_Workshop
+308,2025-05-28,Webinar / Event,WEB_7068,Webinar_AI_Native,1165.19,190553,2325,Webinar / Event,Webinar_AI_Native
+309,2025-06-04,Paid Search,PAI_1749,PS_Brand,2228.64,225569,7876,Paid Search,PS_Brand
+310,2025-06-04,Paid Search,PAI_1749,PS_Brand,1818.89,267737,9351,Paid Search,PS_Brand
+311,2025-06-04,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1914.48,230763,2122,LinkedIn Paid,LI_Product_Leaders
+312,2025-06-04,LinkedIn Paid,LIN_2201,LI_Midmarket,2697.37,466495,4203,LinkedIn Paid,LI_Midmarket
+313,2025-06-04,Meta Paid,PAI_9336,PSOC_AI_Teams,1244.0,155105,2241,Paid Social,PSOC_AI_Teams
+314,2025-06-04,Paid Social,PAI_9336,PSOC_AI_Teams,1568.17,215944,3002,Paid Social,PSOC_AI_Teams
+315,2025-06-04,Organic / Content,ORG_5464,Thought_Leadership,701.97,149976,2963,Organic / Content,Thought_Leadership
+316,2025-06-04,Organic / Content,ORG_4936,SEO_Growth,706.95,155457,3128,Organic / Content,SEO_Growth
+317,2025-06-04,Partner / Referral,PAR_8676,Referral_User,534.95,100633,1796,Partner / Referral,Referral_User
+318,2025-06-04,Partner / Referral,PAR_8676,Referral_User,588.64,127545,2254,Partner / Referral,Referral_User
+319,2025-06-04,Founder / Exec Network,FOU_7149,Founder_Network,238.98,22356,575,Founder / Exec Network,Founder_Network
+320,2025-06-04,Founder / Exec Network,FOU_2721,Exec_Roundtable,226.13,25625,589,Founder / Exec Network,Exec_Roundtable
+321,2025-06-04,Webinar / Event,WEB_0047,Conference_Followup,798.15,132633,1565,Webinar / Event,Conference_Followup
+322,2025-06-04,Webinar / Event,WEB_7068,Webinar_AI_Native,706.46,126428,1532,Webinar / Event,Webinar_AI_Native
+323,2025-06-11,Paid Search,PAI_1276,PS_AI_Workflows,2368.92,362758,12719,Paid Search,PS_AI_Workflows
+324,2025-06-11,Paid Search,PAI_5881,PS_Analytics,2308.57,195926,6756,Paid Search,PS_Analytics
+325,2025-06-11,LinkedIn Paid,LIN_2201,LI_Midmarket,1310.72,123850,1080,LinkedIn Paid,LI_Midmarket
+326,2025-06-11,LinkedIn Paid,LIN_2201,LI_Midmarket,2192.5,338935,3007,LinkedIn Paid,LI_Midmarket
+327,2025-06-11,paid_social,PAI_9202,PSOC_Productivity,1459.84,217551,3072,Paid Social,PSOC_Productivity
+328,2025-06-11,Paid Social,PAI_5951,PSOC_Retarget,1527.37,190316,2701,Paid Social,PSOC_Retarget
+329,2025-06-11,Organic / Content,ORG_5464,Thought_Leadership,663.36,122134,2509,Organic / Content,Thought_Leadership
+330,2025-06-11,Organic / Content,ORG_5464,Thought_Leadership,678.24,69136,1448,Organic / Content,Thought_Leadership
+331,2025-06-11,Partner / Referral,PAR_8676,Referral_User,745.65,157359,2740,Partner / Referral,Referral_User
+332,2025-06-11,Partner / Referral,PAR_7155,Partner_Agency,594.09,126550,2294,Partner / Referral,Partner_Agency
+333,2025-06-11,Founder / Exec Network,FOU_2721,Exec_Roundtable,206.91,27572,709,Founder / Exec Network,Exec_Roundtable
+334,2025-06-11,Founder / Exec Network,FOU_7149,Founder_Network,174.86,34391,899,Founder / Exec Network,Founder_Network
+335,2025-06-11,Webinar / Event,WEB_2728,Virtual_Workshop,814.87,99162,1202,Webinar / Event,Virtual_Workshop
+336,2025-06-11,Webinar / Event,WEB_0047,Conference_Followup,985.82,197989,2374,Webinar / Event,Conference_Followup
+337,2025-06-18,Paid Search,PAI_1749,PS_Brand,2307.8,196567,6871,Paid Search,PS_Brand
+338,2025-06-18,Paid Search,PAI_1749,PS_Brand,2435.67,261846,9076,Paid Search,PS_Brand
+339,2025-06-18,LinkedIn Paid,LIN_4802,LI_AI_Ops,1291.21,275552,2483,LinkedIn Paid,LI_AI_Ops
+340,2025-06-18,LinkedIn Paid,LIN_4802,LI_AI_Ops,1966.6,318237,2864,LinkedIn Paid,LI_AI_Ops
+341,2025-06-18,Paid Social,PAI_9202,PSOC_Productivity,1192.02,240830,3429,Paid Social,PSOC_Productivity
+342,2025-06-18,Meta Paid,PAI_5951,PSOC_Retarget,1789.34,383534,5303,Paid Social,PSOC_Retarget
+343,2025-06-18,Organic / Content,ORG_4936,SEO_Growth,849.52,182668,3587,Organic / Content,SEO_Growth
+344,2025-06-18,Organic / Content,ORG_5464,Thought_Leadership,809.56,130142,2595,Organic / Content,Thought_Leadership
+345,2025-06-18,Partner / Referral,PAR_8676,Referral_User,509.21,90828,1594,Partner / Referral,Referral_User
+346,2025-06-18,Partner / Referral,PAR_4158,Partner_Cloud,387.9,71429,1274,Partner / Referral,Partner_Cloud
+347,2025-06-18,Founder / Exec Network,FOU_7149,Founder_Network,212.14,24578,597,Founder / Exec Network,Founder_Network
+348,2025-06-18,Founder / Exec Network,FOU_2721,Exec_Roundtable,276.46,40820,976,Founder / Exec Network,Exec_Roundtable
+349,2025-06-18,Webinar / Event,WEB_0047,Conference_Followup,610.57,130405,1627,Webinar / Event,Conference_Followup
+350,2025-06-18,Webinar / Event,WEB_7068,Webinar_AI_Native,692.16,129088,1492,Webinar / Event,Webinar_AI_Native
+351,2025-06-25,Paid Search,PAI_1276,PS_AI_Workflows,2000.7,248219,8774,Paid Search,PS_AI_Workflows
+352,2025-06-25,Paid Search,PAI_5881,PS_Analytics,1588.46,217899,7585,Paid Search,PS_Analytics
+353,2025-06-25,LinkedIn Paid,LIN_2201,LI_Midmarket,1929.52,214239,1942,LinkedIn Paid,LI_Midmarket
+354,2025-06-25,LinkedIn Paid,LIN_4802,LI_AI_Ops,1661.14,326466,2863,LinkedIn Paid,LI_AI_Ops
+355,2025-06-25,Meta Paid,PAI_5951,PSOC_Retarget,1714.63,162825,2182,Paid Social,PSOC_Retarget
+356,2025-06-25,paid_social,PAI_9336,PSOC_AI_Teams,1705.97,216819,3030,Paid Social,PSOC_AI_Teams
+357,2025-06-25,Organic / Content,ORG_5464,Thought_Leadership,679.93,69830,1415,Organic / Content,Thought_Leadership
+358,2025-06-25,Organic / Content,ORG_3641,Content_AI_Work,688.47,101223,1997,Organic / Content,Content_AI_Work
+359,2025-06-25,Partner / Referral,PAR_4158,Partner_Cloud,596.19,111508,2027,Partner / Referral,Partner_Cloud
+360,2025-06-25,Partner / Referral,PAR_4158,Partner_Cloud,481.23,45924,856,Partner / Referral,Partner_Cloud
+361,2025-06-25,Founder / Exec Network,FOU_2721,Exec_Roundtable,199.7,28286,691,Founder / Exec Network,Exec_Roundtable
+362,2025-06-25,Founder / Exec Network,FOU_7149,Founder_Network,233.61,21773,514,Founder / Exec Network,Founder_Network
+363,2025-06-25,Webinar / Event,WEB_0047,Conference_Followup,808.01,175543,2080,Webinar / Event,Conference_Followup
+364,2025-06-25,Webinar / Event,WEB_0047,Conference_Followup,629.39,128570,1504,Webinar / Event,Conference_Followup
+365,2025-07-02,Paid Search,PAI_1749,PS_Brand,2387.69,409878,14363,Paid Search,PS_Brand
+366,2025-07-02,Paid Search,PAI_5881,PS_Analytics,2597.79,291547,10210,Paid Search,PS_Analytics
+367,2025-07-02,LinkedIn Paid,LIN_4802,LI_AI_Ops,1611.81,146921,1258,LinkedIn Paid,LI_AI_Ops
+368,2025-07-02,LinkedIn Paid,LIN_4802,LI_AI_Ops,1500.29,225045,2014,LinkedIn Paid,LI_AI_Ops
+369,2025-07-02,Meta Paid,PAI_9336,PSOC_AI_Teams,1475.15,146654,2039,Paid Social,PSOC_AI_Teams
+370,2025-07-02,paid_social,PAI_9336,PSOC_AI_Teams,1528.84,207480,2917,Paid Social,PSOC_AI_Teams
+371,2025-07-02,Organic / Content,ORG_4936,SEO_Growth,684.91,121105,2385,Organic / Content,SEO_Growth
+372,2025-07-02,Organic / Content,ORG_3641,Content_AI_Work,688.24,87919,1825,Organic / Content,Content_AI_Work
+373,2025-07-02,Partner / Referral,PAR_8676,Referral_User,517.45,112120,2066,Partner / Referral,Referral_User
+374,2025-07-02,Partner / Referral,PAR_8676,Referral_User,502.4,95309,1650,Partner / Referral,Referral_User
+375,2025-07-02,Founder / Exec Network,FOU_7149,Founder_Network,213.68,46829,1199,Founder / Exec Network,Founder_Network
+376,2025-07-02,Founder / Exec Network,FOU_7149,Founder_Network,253.8,49108,1223,Founder / Exec Network,Founder_Network
+377,2025-07-02,Webinar / Event,WEB_2728,Virtual_Workshop,1189.63,195230,2275,Webinar / Event,Virtual_Workshop
+378,2025-07-02,Webinar / Event,WEB_0047,Conference_Followup,872.02,101138,1202,Webinar / Event,Conference_Followup
+379,2025-07-09,Paid Search,PAI_5881,PS_Analytics,2168.99,228045,8016,Paid Search,PS_Analytics
+380,2025-07-09,Paid Search,PAI_1749,PS_Brand,1360.21,212980,7470,Paid Search,PS_Brand
+381,2025-07-09,LinkedIn Paid,LIN_4802,LI_AI_Ops,2306.53,476016,4307,LinkedIn Paid,LI_AI_Ops
+382,2025-07-09,LinkedIn Paid,LIN_2201,LI_Midmarket,1653.12,267875,2488,LinkedIn Paid,LI_Midmarket
+383,2025-07-09,paid_social,PAI_9202,PSOC_Productivity,1259.31,273492,3813,Paid Social,PSOC_Productivity
+384,2025-07-09,Facebook Ads,PAI_5951,PSOC-Retarget,1848.69,281857,3950,Paid Social,PSOC_Retarget
+385,2025-07-09,Organic / Content,ORG_5464,Thought_Leadership,759.03,101332,2118,Organic / Content,Thought_Leadership
+386,2025-07-09,Organic / Content,ORG_4936,SEO_Growth,582.89,75738,1510,Organic / Content,SEO_Growth
+387,2025-07-09,Partner / Referral,PAR_7155,Partner_Agency,458.41,76629,1359,Partner / Referral,Partner_Agency
+388,2025-07-09,Partner / Referral,PAR_4158,Partner_Cloud,537.06,49456,871,Partner / Referral,Partner_Cloud
+389,2025-07-09,Founder / Exec Network,FOU_7149,Founder_Network,210.69,40694,1056,Founder / Exec Network,Founder_Network
+390,2025-07-09,Founder / Exec Network,FOU_2721,Exec_Roundtable,237.65,43066,1086,Founder / Exec Network,Exec_Roundtable
+391,2025-07-09,Webinar / Event,WEB_7068,Webinar_AI_Native,637.04,130158,1554,Webinar / Event,Webinar_AI_Native
+392,2025-07-09,Webinar / Event,WEB_0047,Conference_Followup,997.9,132710,1555,Webinar / Event,Conference_Followup
+393,2025-07-16,Paid Search,PAI_5881,PS_Analytics,2369.61,355076,12548,Paid Search,PS_Analytics
+394,2025-07-16,Paid Search,PAI_1276,PS_AI_Workflows,2396.12,342221,11815,Paid Search,PS_AI_Workflows
+395,2025-07-16,LinkedIn Paid,LIN_2201,LI_Midmarket,1435.19,244757,2090,LinkedIn Paid,LI_Midmarket
+396,2025-07-16,LinkedIn Paid,LIN_4802,LI_AI_Ops,1961.01,313706,2834,LinkedIn Paid,LI_AI_Ops
+397,2025-07-16,Meta Paid,PAI_9202,PSOC_Productivity,1643.6,263250,3787,Paid Social,PSOC_Productivity
+398,2025-07-16,Meta Paid,PAI_9336,PSOC_AI_Teams,836.69,121747,1725,Paid Social,PSOC_AI_Teams
+399,2025-07-16,Organic / Content,ORG_5464,Thought_Leadership,621.47,78215,1558,Organic / Content,Thought_Leadership
+400,2025-07-16,Organic / Content,ORG_5464,Thought_Leadership,630.71,120633,2424,Organic / Content,Thought_Leadership
+401,2025-07-16,Partner / Referral,PAR_4158,Partner_Cloud,555.15,103752,1871,Partner / Referral,Partner_Cloud
+402,2025-07-16,Partner / Referral,PAR_8676,Referral_User,419.82,50442,875,Partner / Referral,Referral_User
+403,2025-07-16,Founder / Exec Network,FOU_7149,Founder_Network,227.78,49061,1259,Founder / Exec Network,Founder_Network
+404,2025-07-16,Founder / Exec Network,FOU_7149,Founder_Network,201.59,22636,554,Founder / Exec Network,Founder_Network
+405,2025-07-16,Webinar / Event,WEB_0047,Conference_Followup,768.25,127027,1491,Webinar / Event,Conference_Followup
+406,2025-07-16,Webinar / Event,WEB_7068,Webinar_AI_Native,689.03,114576,1361,Webinar / Event,Webinar_AI_Native
+407,2025-07-23,Paid Search,PAI_5881,PS_Analytics,2549.09,213618,7500,Paid Search,PS_Analytics
+408,2025-07-23,Paid Search,PAI_5881,PS_Analytics,1908.47,317492,11198,Paid Search,PS_Analytics
+409,2025-07-23,LinkedIn Paid,LIN_2201,LI_Midmarket,1864.56,174008,1610,LinkedIn Paid,LI_Midmarket
+410,2025-07-23,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2209.73,339961,2990,LinkedIn Paid,LI_Product_Leaders
+411,2025-07-23,Facebook Ads,PAI_5951,PSOC_Retarget,862.8,177835,2575,Paid Social,PSOC_Retarget
+412,2025-07-23,Instagram Ads,PAI_5951,PSOC_Retarget,1344.67,119954,1694,Paid Social,PSOC_Retarget
+413,2025-07-23,Organic / Content,ORG_4936,SEO_Growth,589.83,69314,1289,Organic / Content,SEO_Growth
+414,2025-07-23,Organic / Content,ORG_3641,Content_AI_Work,843.91,68119,1358,Organic / Content,Content_AI_Work
+415,2025-07-23,Partner / Referral,PAR_4158,Partner_Cloud,506.02,74836,1370,Partner / Referral,Partner_Cloud
+416,2025-07-23,Partner / Referral,PAR_8676,Referral_User,545.19,77130,1410,Partner / Referral,Referral_User
+417,2025-07-23,Founder / Exec Network,FOU_7149,Founder_Network,211.13,45050,1086,Founder / Exec Network,Founder_Network
+418,2025-07-23,Founder / Exec Network,FOU_2721,Exec_Roundtable,202.5,44358,1082,Founder / Exec Network,Exec_Roundtable
+419,2025-07-23,Webinar / Event,WEB_2728,Virtual_Workshop,977.22,184952,2246,Webinar / Event,Virtual_Workshop
+420,2025-07-23,Webinar / Event,WEB_0047,Conference_Followup,831.53,68216,858,Webinar / Event,Conference_Followup
+421,2025-07-30,Paid Search,PAI_1749,PS_Brand,1622.34,340315,11894,Paid Search,PS_Brand
+422,2025-07-30,Paid Search,PAI_1276,PS_AI_Workflows,1370.37,142517,4926,Paid Search,PS_AI_Workflows
+423,2025-07-30,LinkedIn Paid,LIN_4802,LI_AI_Ops,1697.55,358182,3279,LinkedIn Paid,LI_AI_Ops
+424,2025-07-30,LinkedIn Paid,LIN_4802,LI_AI_Ops,2066.28,175055,1558,LinkedIn Paid,LI_AI_Ops
+425,2025-07-30,Paid Social,PAI_5951,PSOC_Retarget,905.93,97747,1415,Paid Social,PSOC_Retarget
+426,2025-07-30,Meta Paid,PAI_5951,PSOC_Retarget,1246.17,191872,2779,Paid Social,PSOC_Retarget
+427,2025-07-30,Organic / Content,ORG_4936,SEO_Growth,711.85,141013,2738,Organic / Content,SEO_Growth
+428,2025-07-30,Organic / Content,ORG_3641,Content_AI_Work,646.96,109356,2192,Organic / Content,Content_AI_Work
+429,2025-07-30,Partner / Referral,PAR_7155,Partner_Agency,474.72,103894,1887,Partner / Referral,Partner_Agency
+430,2025-07-30,Partner / Referral,PAR_8676,Referral_User,427.34,91908,1715,Partner / Referral,Referral_User
+431,2025-07-30,Founder / Exec Network,FOU_2721,Exec_Roundtable,157.5,29869,738,Founder / Exec Network,Exec_Roundtable
+432,2025-07-30,Founder / Exec Network,FOU_2721,Exec_Roundtable,225.92,25282,644,Founder / Exec Network,Exec_Roundtable
+433,2025-07-30,Webinar / Event,WEB_0047,Conference_Followup,919.14,79799,948,Webinar / Event,Conference_Followup
+434,2025-07-30,Webinar / Event,WEB_2728,Virtual_Workshop,1036.15,215958,2628,Webinar / Event,Virtual_Workshop
+435,2025-08-06,Paid Search,PAI_1749,PS_Brand,2109.32,346134,12224,Paid Search,PS_Brand
+436,2025-08-06,Paid Search,PAI_5881,PS_Analytics,1921.65,298090,10447,Paid Search,PS_Analytics
+437,2025-08-06,LinkedIn Paid,LIN_4802,LI_AI_Ops,2037.89,203012,1819,LinkedIn Paid,LI_AI_Ops
+438,2025-08-06,LinkedIn Paid,LIN_4802,LI_AI_Ops,1906.03,219991,2007,LinkedIn Paid,LI_AI_Ops
+439,2025-08-06,Paid Social,PAI_9202,PSOC_Productivity,1243.54,166976,2348,Paid Social,PSOC_Productivity
+440,2025-08-06,Meta Paid,PAI_9202,PSOC-Productivity,1602.25,192228,2680,Paid Social,PSOC_Productivity
+441,2025-08-06,Organic / Content,ORG_3641,Content_AI_Work,720.02,63616,1261,Organic / Content,Content_AI_Work
+442,2025-08-06,Organic / Content,ORG_5464,Thought_Leadership,592.86,69911,1426,Organic / Content,Thought_Leadership
+443,2025-08-06,Partner / Referral,PAR_7155,Partner_Agency,577.84,53180,997,Partner / Referral,Partner_Agency
+444,2025-08-06,Partner / Referral,PAR_7155,Partner_Agency,520.85,99928,1758,Partner / Referral,Partner_Agency
+445,2025-08-06,Founder / Exec Network,FOU_2721,Exec_Roundtable,173.93,38009,904,Founder / Exec Network,Exec_Roundtable
+446,2025-08-06,Founder / Exec Network,FOU_7149,Founder_Network,220.16,32960,787,Founder / Exec Network,Founder_Network
+447,2025-08-06,Webinar / Event,WEB_7068,Webinar_AI_Native,893.52,165299,1958,Webinar / Event,Webinar_AI_Native
+448,2025-08-06,Webinar / Event,WEB_7068,Webinar_AI_Native,1047.87,224389,2770,Webinar / Event,Webinar_AI_Native
+449,2025-08-13,Paid Search,PAI_5881,PS_Analytics,2171.47,262442,9239,Paid Search,PS_Analytics
+450,2025-08-13,Paid Search,PAI_5881,PS_Analytics,1942.56,271845,9539,Paid Search,PS_Analytics
+451,2025-08-13,LinkedIn Paid,LIN_2201,LI_Midmarket,1847.87,375474,3445,LinkedIn Paid,LI_Midmarket
+452,2025-08-13,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1827.58,259233,2275,LinkedIn Paid,LI_Product_Leaders
+453,2025-08-13,Facebook Ads,PAI_9202,PSOC-Productivity,1551.21,247206,3442,Paid Social,PSOC_Productivity
+454,2025-08-13,Facebook Ads,PAI_9336,PSOC_AI_Teams,1254.0,207919,2907,Paid Social,PSOC_AI_Teams
+455,2025-08-13,Organic / Content,ORG_4936,SEO_Growth,725.41,132010,2583,Organic / Content,SEO_Growth
+456,2025-08-13,Organic / Content,ORG_4936,SEO_Growth,618.55,55363,1140,Organic / Content,SEO_Growth
+457,2025-08-13,Partner / Referral,PAR_4158,Partner_Cloud,402.64,67964,1250,Partner / Referral,Partner_Cloud
+458,2025-08-13,Partner / Referral,PAR_4158,Partner_Cloud,544.94,53909,941,Partner / Referral,Partner_Cloud
+459,2025-08-13,Founder / Exec Network,FOU_7149,Founder_Network,264.76,32546,820,Founder / Exec Network,Founder_Network
+460,2025-08-13,Founder / Exec Network,FOU_7149,Founder_Network,216.22,20501,538,Founder / Exec Network,Founder_Network
+461,2025-08-13,Webinar / Event,WEB_0047,Conference_Followup,557.59,116533,1431,Webinar / Event,Conference_Followup
+462,2025-08-13,Webinar / Event,WEB_7068,Webinar_AI_Native,915.66,199038,2390,Webinar / Event,Webinar_AI_Native
+463,2025-08-20,Paid Search,PAI_5881,PS_Analytics,1980.56,190982,6662,Paid Search,PS_Analytics
+464,2025-08-20,Paid Search,PAI_5881,PS_Analytics,2836.67,549226,19627,Paid Search,PS_Analytics
+465,2025-08-20,LinkedIn Paid,LIN_2201,LI_Midmarket,2046.59,370110,3261,LinkedIn Paid,LI_Midmarket
+466,2025-08-20,LinkedIn Paid,LIN_4802,LI_AI_Ops,1698.92,189666,1792,LinkedIn Paid,LI_AI_Ops
+467,2025-08-20,Instagram Ads,PAI_9336,PSOC_AI_Teams,1495.94,317038,4448,Paid Social,PSOC_AI_Teams
+468,2025-08-20,paid_social,PAI_5951,PSOC_Retarget,1514.83,166733,2337,Paid Social,PSOC_Retarget
+469,2025-08-20,Organic / Content,ORG_3641,Content_AI_Work,835.4,74731,1489,Organic / Content,Content_AI_Work
+470,2025-08-20,Organic / Content,ORG_4936,SEO_Growth,681.96,138634,2787,Organic / Content,SEO_Growth
+471,2025-08-20,Partner / Referral,PAR_4158,Partner_Cloud,562.11,59048,1090,Partner / Referral,Partner_Cloud
+472,2025-08-20,Partner / Referral,PAR_7155,Partner_Agency,554.35,73387,1331,Partner / Referral,Partner_Agency
+473,2025-08-20,Founder / Exec Network,FOU_7149,Founder_Network,218.96,32087,783,Founder / Exec Network,Founder_Network
+474,2025-08-20,Founder / Exec Network,FOU_2721,Exec_Roundtable,218.95,29751,759,Founder / Exec Network,Exec_Roundtable
+475,2025-08-20,Webinar / Event,WEB_2728,Virtual_Workshop,899.81,83338,958,Webinar / Event,Virtual_Workshop
+476,2025-08-20,Webinar / Event,WEB_0047,Conference_Followup,767.35,123707,1474,Webinar / Event,Conference_Followup
+477,2025-08-27,Paid Search,PAI_1276,PS_AI_Workflows,2330.22,206587,7205,Paid Search,PS_AI_Workflows
+478,2025-08-27,Paid Search,PAI_1276,PS_AI_Workflows,2784.32,398525,13991,Paid Search,PS_AI_Workflows
+479,2025-08-27,LinkedIn Paid,LIN_2201,LI_Midmarket,1628.41,289417,2669,LinkedIn Paid,LI_Midmarket
+480,2025-08-27,LinkedIn Paid,LIN_4802,LI_AI_Ops,2067.02,309540,2847,LinkedIn Paid,LI_AI_Ops
+481,2025-08-27,Paid Social,PAI_9202,PSOC_Productivity,1172.67,204892,2876,Paid Social,PSOC_Productivity
+482,2025-08-27,paid_social,PAI_9336,PSOC_AI_Teams,1195.84,174417,2399,Paid Social,PSOC_AI_Teams
+483,2025-08-27,Organic / Content,ORG_4936,SEO_Growth,733.62,83524,1693,Organic / Content,SEO_Growth
+484,2025-08-27,Organic / Content,ORG_5464,Thought_Leadership,727.15,64126,1229,Organic / Content,Thought_Leadership
+485,2025-08-27,Partner / Referral,PAR_7155,Partner_Agency,534.53,62951,1078,Partner / Referral,Partner_Agency
+486,2025-08-27,Partner / Referral,PAR_4158,Partner_Cloud,603.89,111581,1972,Partner / Referral,Partner_Cloud
+487,2025-08-27,Founder / Exec Network,FOU_2721,Exec_Roundtable,181.62,16729,402,Founder / Exec Network,Exec_Roundtable
+488,2025-08-27,Founder / Exec Network,FOU_7149,Founder_Network,232.52,25017,622,Founder / Exec Network,Founder_Network
+489,2025-08-27,Webinar / Event,WEB_7068,Webinar_AI_Native,814.69,81114,982,Webinar / Event,Webinar_AI_Native
+490,2025-08-27,Webinar / Event,WEB_0047,Conference_Followup,900.85,93424,1188,Webinar / Event,Conference_Followup
+491,2025-09-03,Paid Search,PAI_1276,PS_AI_Workflows,2339.75,300977,10473,Paid Search,PS_AI_Workflows
+492,2025-09-03,Paid Search,PAI_1749,PS_Brand,1288.5,116358,4054,Paid Search,PS_Brand
+493,2025-09-03,LinkedIn Paid,LIN_4802,LI_AI_Ops,2268.41,275232,2453,LinkedIn Paid,LI_AI_Ops
+494,2025-09-03,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2049.52,359837,3187,LinkedIn Paid,LI_Product_Leaders
+495,2025-09-03,Instagram Ads,PAI_9336,PSOC_AI_Teams,1715.93,143669,2015,Paid Social,PSOC_AI_Teams
+496,2025-09-03,paid_social,PAI_5951,PSOC_Retarget,1775.74,160750,2252,Paid Social,PSOC_Retarget
+497,2025-09-03,Organic / Content,ORG_4936,SEO_Growth,682.87,71140,1414,Organic / Content,SEO_Growth
+498,2025-09-03,Organic / Content,ORG_3641,Content_AI_Work,638.29,139035,2785,Organic / Content,Content_AI_Work
+499,2025-09-03,Partner / Referral,PAR_8676,Referral_User,438.54,60166,1066,Partner / Referral,Referral_User
+500,2025-09-03,Partner / Referral,PAR_8676,Referral_User,350.8,61827,1141,Partner / Referral,Referral_User
+501,2025-09-03,Founder / Exec Network,FOU_2721,Exec_Roundtable,221.43,36950,938,Founder / Exec Network,Exec_Roundtable
+502,2025-09-03,Founder / Exec Network,FOU_7149,Founder_Network,238.74,44219,1101,Founder / Exec Network,Founder_Network
+503,2025-09-03,Webinar / Event,WEB_0047,Conference_Followup,1010.96,135159,1637,Webinar / Event,Conference_Followup
+504,2025-09-03,Webinar / Event,WEB_2728,Virtual_Workshop,945.42,193482,2373,Webinar / Event,Virtual_Workshop
+505,2025-09-10,Paid Search,PAI_1276,PS_AI_Workflows,2488.33,477766,16657,Paid Search,PS_AI_Workflows
+506,2025-09-10,Paid Search,PAI_1276,PS_AI_Workflows,1852.58,284459,10056,Paid Search,PS_AI_Workflows
+507,2025-09-10,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1826.66,230069,2033,LinkedIn Paid,LI_Product_Leaders
+508,2025-09-10,LinkedIn Paid,LIN_4802,LI_AI_Ops,2158.87,474696,4358,LinkedIn Paid,LI_AI_Ops
+509,2025-09-10,Meta Paid,PAI_9202,PSOC_Productivity,2235.08,203862,2763,Paid Social,PSOC_Productivity
+510,2025-09-10,Instagram Ads,PAI_5951,psoc_retarget,1367.33,181931,2559,Paid Social,psoc_retarget
+511,2025-09-10,Organic / Content,ORG_5464,Thought_Leadership,585.5,55599,1072,Organic / Content,Thought_Leadership
+512,2025-09-10,Organic / Content,ORG_3641,Content_AI_Work,780.14,157261,3159,Organic / Content,Content_AI_Work
+513,2025-09-10,Partner / Referral,PAR_4158,Partner_Cloud,553.75,75839,1381,Partner / Referral,Partner_Cloud
+514,2025-09-10,Partner / Referral,PAR_8676,Referral_User,483.0,69055,1244,Partner / Referral,Referral_User
+515,2025-09-10,Founder / Exec Network,FOU_7149,Founder_Network,220.22,42818,1119,Founder / Exec Network,Founder_Network
+516,2025-09-10,Founder / Exec Network,FOU_7149,Founder_Network,207.35,19917,520,Founder / Exec Network,Founder_Network
+517,2025-09-10,Webinar / Event,WEB_7068,Webinar_AI_Native,974.15,192890,2397,Webinar / Event,Webinar_AI_Native
+518,2025-09-10,Webinar / Event,WEB_7068,Webinar_AI_Native,920.61,83245,1041,Webinar / Event,Webinar_AI_Native
+519,2025-09-17,Paid Search,PAI_5881,PS_Analytics,2030.91,371145,12843,Paid Search,PS_Analytics
+520,2025-09-17,Paid Search,PAI_1749,PS_Brand,2772.23,570976,20329,Paid Search,PS_Brand
+521,2025-09-17,LinkedIn Paid,LIN_2201,LI_Midmarket,1866.77,196373,1786,LinkedIn Paid,LI_Midmarket
+522,2025-09-17,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2177.45,352448,3130,LinkedIn Paid,LI_Product_Leaders
+523,2025-09-17,paid_social,PAI_9202,PSOC_Productivity,1570.59,181578,2553,Paid Social,PSOC_Productivity
+524,2025-09-17,Facebook Ads,PAI_5951,PSOC_Retarget,1922.03,398825,5605,Paid Social,PSOC_Retarget
+525,2025-09-17,Organic / Content,ORG_3641,Content_AI_Work,825.01,66390,1324,Organic / Content,Content_AI_Work
+526,2025-09-17,Organic / Content,ORG_5464,Thought_Leadership,868.57,174485,3534,Organic / Content,Thought_Leadership
+527,2025-09-17,Partner / Referral,PAR_7155,Partner_Agency,665.73,67157,1210,Partner / Referral,Partner_Agency
+528,2025-09-17,Partner / Referral,PAR_7155,Partner_Agency,538.09,85156,1494,Partner / Referral,Partner_Agency
+529,2025-09-17,Founder / Exec Network,FOU_2721,Exec_Roundtable,216.74,33951,802,Founder / Exec Network,Exec_Roundtable
+530,2025-09-17,Founder / Exec Network,FOU_7149,Founder_Network,245.79,49474,1230,Founder / Exec Network,Founder_Network
+531,2025-09-17,Webinar / Event,WEB_0047,Conference_Followup,1113.19,154241,1819,Webinar / Event,Conference_Followup
+532,2025-09-17,Webinar / Event,WEB_0047,Conference_Followup,1145.1,94822,1128,Webinar / Event,Conference_Followup
+533,2025-09-24,Paid Search,PAI_1749,PS_Brand,2180.4,474776,16593,Paid Search,PS_Brand
+534,2025-09-24,Paid Search,PAI_5881,PS_Analytics,2578.75,226512,8044,Paid Search,PS_Analytics
+535,2025-09-24,LinkedIn Paid,LIN_2201,LI_Midmarket,1669.27,280455,2460,LinkedIn Paid,LI_Midmarket
+536,2025-09-24,LinkedIn Paid,LIN_4802,LI_AI_Ops,1428.54,166544,1533,LinkedIn Paid,LI_AI_Ops
+537,2025-09-24,Paid Social,PAI_9336,PSOC_AI_Teams,1968.24,188868,2675,Paid Social,PSOC_AI_Teams
+538,2025-09-24,Facebook Ads,PAI_9202,psoc_productivity,2096.61,182828,2578,Paid Social,psoc_productivity
+539,2025-09-24,Organic / Content,ORG_5464,Thought_Leadership,645.65,75861,1532,Organic / Content,Thought_Leadership
+540,2025-09-24,Organic / Content,ORG_4936,SEO_Growth,755.86,152632,3033,Organic / Content,SEO_Growth
+541,2025-09-24,Partner / Referral,PAR_8676,Referral_User,481.96,44616,808,Partner / Referral,Referral_User
+542,2025-09-24,Partner / Referral,PAR_4158,Partner_Cloud,609.57,132482,2351,Partner / Referral,Partner_Cloud
+543,2025-09-24,Founder / Exec Network,FOU_2721,Exec_Roundtable,206.38,28090,709,Founder / Exec Network,Exec_Roundtable
+544,2025-09-24,Founder / Exec Network,FOU_7149,Founder_Network,228.48,43811,1171,Founder / Exec Network,Founder_Network
+545,2025-09-24,Webinar / Event,WEB_2728,Virtual_Workshop,659.2,78098,917,Webinar / Event,Virtual_Workshop
+546,2025-09-24,Webinar / Event,WEB_7068,Webinar_AI_Native,727.83,95412,1132,Webinar / Event,Webinar_AI_Native
+547,2025-10-01,Paid Search,PAI_1749,PS_Brand,2573.13,414242,14339,Paid Search,PS_Brand
+548,2025-10-01,Paid Search,PAI_1749,PS_Brand,2314.82,436698,15420,Paid Search,PS_Brand
+549,2025-10-01,LinkedIn Paid,LIN_4802,LI_AI_Ops,1541.65,178094,1608,LinkedIn Paid,LI_AI_Ops
+550,2025-10-01,LinkedIn Paid,LIN_2201,LI_Midmarket,1760.49,264831,2414,LinkedIn Paid,LI_Midmarket
+551,2025-10-01,paid_social,PAI_9336,PSOC_AI_Teams,1299.48,260456,3586,Paid Social,PSOC_AI_Teams
+552,2025-10-01,Instagram Ads,PAI_9336,PSOC_AI_Teams,1856.29,335448,4547,Paid Social,PSOC_AI_Teams
+553,2025-10-01,Organic / Content,ORG_4936,SEO_Growth,729.79,75656,1517,Organic / Content,SEO_Growth
+554,2025-10-01,Organic / Content,ORG_3641,Content_AI_Work,767.23,79789,1558,Organic / Content,Content_AI_Work
+555,2025-10-01,Partner / Referral,PAR_4158,Partner_Cloud,591.06,62702,1215,Partner / Referral,Partner_Cloud
+556,2025-10-01,Partner / Referral,PAR_7155,Partner_Agency,564.21,92357,1615,Partner / Referral,Partner_Agency
+557,2025-10-01,Founder / Exec Network,FOU_2721,Exec_Roundtable,268.84,23900,611,Founder / Exec Network,Exec_Roundtable
+558,2025-10-01,Founder / Exec Network,FOU_2721,Exec_Roundtable,230.65,36167,966,Founder / Exec Network,Exec_Roundtable
+559,2025-10-01,Webinar / Event,WEB_7068,Webinar_AI_Native,832.64,154341,1880,Webinar / Event,Webinar_AI_Native
+560,2025-10-01,Webinar / Event,WEB_2728,Virtual_Workshop,869.82,142931,1660,Webinar / Event,Virtual_Workshop
+561,2025-10-08,Paid Search,PAI_1276,PS_AI_Workflows,2155.13,198375,6799,Paid Search,PS_AI_Workflows
+562,2025-10-08,Paid Search,PAI_1749,PS_Brand,1925.53,301036,10516,Paid Search,PS_Brand
+563,2025-10-08,LinkedIn Paid,LIN_4802,LI_AI_Ops,1477.0,320874,2943,LinkedIn Paid,LI_AI_Ops
+564,2025-10-08,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1380.19,240131,2182,LinkedIn Paid,LI_Product_Leaders
+565,2025-10-08,paid_social,PAI_5951,PSOC_Retarget,715.25,91525,1279,Paid Social,PSOC_Retarget
+566,2025-10-08,Meta Paid,PAI_9336,PSOC_AI_Teams,1867.94,196660,2705,Paid Social,PSOC_AI_Teams
+567,2025-10-08,Organic / Content,ORG_5464,Thought_Leadership,660.88,122472,2475,Organic / Content,Thought_Leadership
+568,2025-10-08,Organic / Content,ORG_4936,SEO_Growth,569.4,64917,1331,Organic / Content,SEO_Growth
+569,2025-10-08,Partner / Referral,PAR_8676,Referral_User,530.37,74579,1292,Partner / Referral,Referral_User
+570,2025-10-08,Partner / Referral,PAR_7155,Partner_Agency,513.27,104455,1855,Partner / Referral,Partner_Agency
+571,2025-10-08,Founder / Exec Network,FOU_7149,Founder_Network,233.28,37153,909,Founder / Exec Network,Founder_Network
+572,2025-10-08,Founder / Exec Network,FOU_7149,Founder_Network,239.03,31689,835,Founder / Exec Network,Founder_Network
+573,2025-10-08,Webinar / Event,WEB_0047,Conference_Followup,809.28,81403,996,Webinar / Event,Conference_Followup
+574,2025-10-08,Webinar / Event,WEB_0047,Conference_Followup,737.2,76358,914,Webinar / Event,Conference_Followup
+575,2025-10-15,Paid Search,PAI_1749,PS_Brand,2866.28,399656,14018,Paid Search,PS_Brand
+576,2025-10-15,Paid Search,PAI_1276,PS_AI_Workflows,2160.71,394533,13627,Paid Search,PS_AI_Workflows
+577,2025-10-15,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1121.99,200199,1737,LinkedIn Paid,LI_Product_Leaders
+578,2025-10-15,LinkedIn Paid,LIN_4802,LI_AI_Ops,1282.11,105776,983,LinkedIn Paid,LI_AI_Ops
+579,2025-10-15,paid_social,PAI_9202,PSOC_Productivity,1605.69,285530,4013,Paid Social,PSOC_Productivity
+580,2025-10-15,paid_social,PAI_5951,PSOC_Retarget,1859.74,315938,4533,Paid Social,PSOC_Retarget
+581,2025-10-15,Organic / Content,ORG_3641,Content_AI_Work,658.22,73338,1449,Organic / Content,Content_AI_Work
+582,2025-10-15,Organic / Content,ORG_4936,SEO_Growth,732.26,136758,2705,Organic / Content,SEO_Growth
+583,2025-10-15,Partner / Referral,PAR_8676,Referral_User,547.28,65898,1141,Partner / Referral,Referral_User
+584,2025-10-15,Partner / Referral,PAR_7155,Partner_Agency,740.6,157753,2877,Partner / Referral,Partner_Agency
+585,2025-10-15,Founder / Exec Network,FOU_2721,Exec_Roundtable,229.59,31161,784,Founder / Exec Network,Exec_Roundtable
+586,2025-10-15,Founder / Exec Network,FOU_2721,Exec_Roundtable,241.83,28888,738,Founder / Exec Network,Exec_Roundtable
+587,2025-10-15,Webinar / Event,WEB_2728,Virtual_Workshop,1071.67,175610,2070,Webinar / Event,Virtual_Workshop
+588,2025-10-15,Webinar / Event,WEB_0047,Conference_Followup,773.89,164783,1931,Webinar / Event,Conference_Followup
+589,2025-10-22,Paid Search,PAI_1276,PS_AI_Workflows,1597.61,238955,8418,Paid Search,PS_AI_Workflows
+590,2025-10-22,Paid Search,PAI_5881,PS_Analytics,2191.26,314907,11216,Paid Search,PS_Analytics
+591,2025-10-22,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1302.7,227201,2048,LinkedIn Paid,LI_Product_Leaders
+592,2025-10-22,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1136.22,224791,2022,LinkedIn Paid,LI_Product_Leaders
+593,2025-10-22,Instagram Ads,PAI_9336,PSOC_AI_Teams,2218.18,291826,4077,Paid Social,PSOC_AI_Teams
+594,2025-10-22,Meta Paid,PAI_9336,PSOC_AI_Teams,1235.81,172292,2359,Paid Social,PSOC_AI_Teams
+595,2025-10-22,Organic / Content,ORG_3641,Content_AI_Work,676.32,95400,1928,Organic / Content,Content_AI_Work
+596,2025-10-22,Organic / Content,ORG_3641,Content_AI_Work,695.22,67030,1287,Organic / Content,Content_AI_Work
+597,2025-10-22,Partner / Referral,PAR_8676,Referral_User,610.63,67138,1253,Partner / Referral,Referral_User
+598,2025-10-22,Partner / Referral,PAR_8676,Referral_User,701.7,72870,1305,Partner / Referral,Referral_User
+599,2025-10-22,Founder / Exec Network,FOU_7149,Founder_Network,245.04,20631,544,Founder / Exec Network,Founder_Network
+600,2025-10-22,Founder / Exec Network,FOU_7149,Founder_Network,160.29,33312,832,Founder / Exec Network,Founder_Network
+601,2025-10-22,Webinar / Event,WEB_7068,Webinar_AI_Native,970.85,196328,2383,Webinar / Event,Webinar_AI_Native
+602,2025-10-22,Webinar / Event,WEB_2728,Virtual_Workshop,1000.59,193746,2452,Webinar / Event,Virtual_Workshop
+603,2025-10-29,Paid Search,PAI_1749,PS_Brand,1982.34,165683,5825,Paid Search,PS_Brand
+604,2025-10-29,Paid Search,PAI_1276,PS_AI_Workflows,2386.4,475961,16644,Paid Search,PS_AI_Workflows
+605,2025-10-29,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1767.54,174673,1543,LinkedIn Paid,LI_Product_Leaders
+606,2025-10-29,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1531.33,130624,1169,LinkedIn Paid,LI_Product_Leaders
+607,2025-10-29,paid_social,PAI_5951,PSOC_Retarget,1089.86,167056,2282,Paid Social,PSOC_Retarget
+608,2025-10-29,paid_social,PAI_9202,PSOC_Productivity,1402.38,227111,3143,Paid Social,PSOC_Productivity
+609,2025-10-29,Organic / Content,ORG_3641,Content_AI_Work,702.06,69919,1395,Organic / Content,Content_AI_Work
+610,2025-10-29,Organic / Content,ORG_3641,Content_AI_Work,712.83,107621,2162,Organic / Content,Content_AI_Work
+611,2025-10-29,Partner / Referral,PAR_4158,Partner_Cloud,662.74,138056,2492,Partner / Referral,Partner_Cloud
+612,2025-10-29,Partner / Referral,PAR_4158,Partner_Cloud,555.72,52041,910,Partner / Referral,Partner_Cloud
+613,2025-10-29,Founder / Exec Network,FOU_2721,Exec_Roundtable,220.57,45646,1176,Founder / Exec Network,Exec_Roundtable
+614,2025-10-29,Founder / Exec Network,FOU_7149,Founder_Network,229.86,50560,1255,Founder / Exec Network,Founder_Network
+615,2025-10-29,Webinar / Event,WEB_0047,Conference_Followup,877.59,157215,1842,Webinar / Event,Conference_Followup
+616,2025-10-29,Webinar / Event,WEB_2728,Virtual_Workshop,968.3,180351,2097,Webinar / Event,Virtual_Workshop
+617,2025-11-05,Paid Search,PAI_1276,PS_AI_Workflows,2198.35,453622,15800,Paid Search,PS_AI_Workflows
+618,2025-11-05,Paid Search,PAI_1276,PS_AI_Workflows,2389.23,454030,15693,Paid Search,PS_AI_Workflows
+619,2025-11-05,LinkedIn Paid,LIN_2201,LI_Midmarket,2359.25,373794,3424,LinkedIn Paid,LI_Midmarket
+620,2025-11-05,LinkedIn Paid,LIN_2201,LI_Midmarket,2068.9,321505,2904,LinkedIn Paid,LI_Midmarket
+621,2025-11-05,Paid Social,PAI_9336,PSOC_AI_Teams,1440.3,245540,3457,Paid Social,PSOC_AI_Teams
+622,2025-11-05,paid_social,PAI_5951,PSOC_Retarget,1731.36,233464,3167,Paid Social,PSOC_Retarget
+623,2025-11-05,Organic / Content,ORG_3641,Content_AI_Work,711.68,98825,2027,Organic / Content,Content_AI_Work
+624,2025-11-05,Organic / Content,ORG_5464,Thought_Leadership,732.56,75538,1520,Organic / Content,Thought_Leadership
+625,2025-11-05,Partner / Referral,PAR_4158,Partner_Cloud,615.72,112292,1996,Partner / Referral,Partner_Cloud
+626,2025-11-05,Partner / Referral,PAR_7155,Partner_Agency,465.91,58638,1041,Partner / Referral,Partner_Agency
+627,2025-11-05,Founder / Exec Network,FOU_7149,Founder_Network,230.0,44346,1172,Founder / Exec Network,Founder_Network
+628,2025-11-05,Founder / Exec Network,FOU_7149,Founder_Network,244.73,34192,847,Founder / Exec Network,Founder_Network
+629,2025-11-05,Webinar / Event,WEB_0047,Conference_Followup,771.37,165733,1975,Webinar / Event,Conference_Followup
+630,2025-11-05,Webinar / Event,WEB_7068,Webinar_AI_Native,571.0,67637,838,Webinar / Event,Webinar_AI_Native
+631,2025-11-12,Paid Search,PAI_5881,PS_Analytics,2584.94,264900,9327,Paid Search,PS_Analytics
+632,2025-11-12,Paid Search,PAI_1276,PS_AI_Workflows,3494.78,719232,24962,Paid Search,PS_AI_Workflows
+633,2025-11-12,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2192.09,409594,3644,LinkedIn Paid,LI_Product_Leaders
+634,2025-11-12,LinkedIn Paid,LIN_2201,LI_Midmarket,2204.96,456522,4107,LinkedIn Paid,LI_Midmarket
+635,2025-11-12,Facebook Ads,PAI_9202,PSOC_Productivity,1834.89,165580,2277,Paid Social,PSOC_Productivity
+636,2025-11-12,Facebook Ads,PAI_9336,PSOC_AI_Teams,1708.22,139250,1926,Paid Social,PSOC_AI_Teams
+637,2025-11-12,Organic / Content,ORG_5464,Thought_Leadership,635.53,70393,1431,Organic / Content,Thought_Leadership
+638,2025-11-12,Organic / Content,ORG_5464,Thought_Leadership,823.25,68555,1397,Organic / Content,Thought_Leadership
+639,2025-11-12,Partner / Referral,PAR_4158,Partner_Cloud,657.22,62329,1095,Partner / Referral,Partner_Cloud
+640,2025-11-12,Partner / Referral,PAR_7155,Partner_Agency,609.38,80360,1480,Partner / Referral,Partner_Agency
+641,2025-11-12,Founder / Exec Network,FOU_2721,Exec_Roundtable,248.19,50450,1243,Founder / Exec Network,Exec_Roundtable
+642,2025-11-12,Founder / Exec Network,FOU_7149,Founder_Network,215.4,44769,1119,Founder / Exec Network,Founder_Network
+643,2025-11-12,Webinar / Event,WEB_2728,Virtual_Workshop,741.65,93031,1099,Webinar / Event,Virtual_Workshop
+644,2025-11-12,Webinar / Event,WEB_7068,Webinar_AI_Native,721.35,87421,1050,Webinar / Event,Webinar_AI_Native
+645,2025-11-19,Paid Search,PAI_1276,PS_AI_Workflows,2157.82,246719,8606,Paid Search,PS_AI_Workflows
+646,2025-11-19,Paid Search,PAI_1749,PS_Brand,1896.38,293671,10367,Paid Search,PS_Brand
+647,2025-11-19,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1476.94,237446,2080,LinkedIn Paid,LI_Product_Leaders
+648,2025-11-19,LinkedIn Paid,LIN_4802,LI_AI_Ops,1875.35,294814,2582,LinkedIn Paid,LI_AI_Ops
+649,2025-11-19,paid_social,PAI_9202,PSOC_Productivity,1582.33,299789,4260,Paid Social,PSOC_Productivity
+650,2025-11-19,Meta Paid,PAI_9202,PSOC_Productivity,1519.16,236500,3334,Paid Social,PSOC_Productivity
+651,2025-11-19,Organic / Content,ORG_5464,Thought_Leadership,856.29,112824,2276,Organic / Content,Thought_Leadership
+652,2025-11-19,Organic / Content,ORG_3641,Content_AI_Work,645.88,138182,2729,Organic / Content,Content_AI_Work
+653,2025-11-19,Partner / Referral,PAR_4158,Partner_Cloud,561.65,80848,1497,Partner / Referral,Partner_Cloud
+654,2025-11-19,Partner / Referral,PAR_7155,Partner_Agency,552.96,55943,1014,Partner / Referral,Partner_Agency
+655,2025-11-19,Founder / Exec Network,FOU_7149,Founder_Network,207.27,28985,780,Founder / Exec Network,Founder_Network
+656,2025-11-19,Founder / Exec Network,FOU_2721,Exec_Roundtable,243.11,19578,483,Founder / Exec Network,Exec_Roundtable
+657,2025-11-19,Webinar / Event,WEB_2728,Virtual_Workshop,1288.51,275562,3384,Webinar / Event,Virtual_Workshop
+658,2025-11-19,Webinar / Event,WEB_0047,Conference_Followup,845.23,163681,1966,Webinar / Event,Conference_Followup
+659,2025-11-26,Paid Search,PAI_1276,PS_AI_Workflows,2080.39,384561,13448,Paid Search,PS_AI_Workflows
+660,2025-11-26,Paid Search,PAI_5881,PS_Analytics,1901.86,208137,7264,Paid Search,PS_Analytics
+661,2025-11-26,LinkedIn Paid,LIN_4802,LI_AI_Ops,2375.01,456181,4207,LinkedIn Paid,LI_AI_Ops
+662,2025-11-26,LinkedIn Paid,LIN_2201,LI_Midmarket,1832.96,379515,3356,LinkedIn Paid,LI_Midmarket
+663,2025-11-26,Paid Social,PAI_9202,PSOC_Productivity,2112.19,450969,6305,Paid Social,PSOC_Productivity
+664,2025-11-26,Paid Social,PAI_9336,PSOC_AI_Teams,1476.53,142556,1990,Paid Social,PSOC_AI_Teams
+665,2025-11-26,Organic / Content,ORG_3641,Content_AI_Work,747.79,123366,2458,Organic / Content,Content_AI_Work
+666,2025-11-26,Organic / Content,ORG_4936,SEO_Growth,802.81,166163,3392,Organic / Content,SEO_Growth
+667,2025-11-26,Partner / Referral,PAR_4158,Partner_Cloud,485.08,88165,1553,Partner / Referral,Partner_Cloud
+668,2025-11-26,Partner / Referral,PAR_7155,Partner_Agency,812.32,154467,2853,Partner / Referral,Partner_Agency
+669,2025-11-26,Founder / Exec Network,FOU_2721,Exec_Roundtable,214.45,44800,1053,Founder / Exec Network,Exec_Roundtable
+670,2025-11-26,Founder / Exec Network,FOU_2721,Exec_Roundtable,239.17,31273,771,Founder / Exec Network,Exec_Roundtable
+671,2025-11-26,Webinar / Event,WEB_2728,Virtual_Workshop,997.94,195328,2281,Webinar / Event,Virtual_Workshop
+672,2025-11-26,Webinar / Event,WEB_7068,Webinar_AI_Native,1056.62,143936,1780,Webinar / Event,Webinar_AI_Native
+673,2025-12-03,Paid Search,PAI_1749,PS_Brand,2308.67,421706,14874,Paid Search,PS_Brand
+674,2025-12-03,Paid Search,PAI_5881,PS_Analytics,1859.32,289034,10061,Paid Search,PS_Analytics
+675,2025-12-03,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1659.19,252704,2205,LinkedIn Paid,LI_Product_Leaders
+676,2025-12-03,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1814.47,360397,3330,LinkedIn Paid,LI_Product_Leaders
+677,2025-12-03,Meta Paid,PAI_9202,PSOC_Productivity,970.71,173902,2478,Paid Social,PSOC_Productivity
+678,2025-12-03,Instagram Ads,PAI_5951,psoc_retarget,1783.77,199395,2792,Paid Social,psoc_retarget
+679,2025-12-03,Organic / Content,ORG_3641,Content_AI_Work,610.26,73448,1480,Organic / Content,Content_AI_Work
+680,2025-12-03,Organic / Content,ORG_5464,Thought_Leadership,630.07,120786,2366,Organic / Content,Thought_Leadership
+681,2025-12-03,Partner / Referral,PAR_7155,Partner_Agency,733.54,71278,1353,Partner / Referral,Partner_Agency
+682,2025-12-03,Partner / Referral,PAR_8676,Referral_User,434.88,67557,1236,Partner / Referral,Referral_User
+683,2025-12-03,Founder / Exec Network,FOU_2721,Exec_Roundtable,194.19,33584,840,Founder / Exec Network,Exec_Roundtable
+684,2025-12-03,Founder / Exec Network,FOU_2721,Exec_Roundtable,186.31,37129,950,Founder / Exec Network,Exec_Roundtable
+685,2025-12-03,Webinar / Event,WEB_7068,Webinar_AI_Native,840.21,98763,1190,Webinar / Event,Webinar_AI_Native
+686,2025-12-03,Webinar / Event,WEB_7068,Webinar_AI_Native,1071.8,226144,2711,Webinar / Event,Webinar_AI_Native
+687,2025-12-10,Paid Search,PAI_1276,PS_AI_Workflows,2221.04,465589,16386,Paid Search,PS_AI_Workflows
+688,2025-12-10,Paid Search,PAI_5881,PS_Analytics,2428.31,335862,11767,Paid Search,PS_Analytics
+689,2025-12-10,LinkedIn Paid,LIN_4802,LI_AI_Ops,1504.57,165188,1524,LinkedIn Paid,LI_AI_Ops
+690,2025-12-10,LinkedIn Paid,LIN_2201,LI_Midmarket,1384.28,247595,2214,LinkedIn Paid,LI_Midmarket
+691,2025-12-10,Meta Paid,PAI_9336,PSOC_AI_Teams,1968.02,214707,2937,Paid Social,PSOC_AI_Teams
+692,2025-12-10,Meta Paid,PAI_9336,PSOC_AI_Teams,1023.39,173230,2408,Paid Social,PSOC_AI_Teams
+693,2025-12-10,Organic / Content,ORG_4936,SEO_Growth,766.13,121044,2487,Organic / Content,SEO_Growth
+694,2025-12-10,Organic / Content,ORG_5464,Thought_Leadership,798.88,93248,1827,Organic / Content,Thought_Leadership
+695,2025-12-10,Partner / Referral,PAR_4158,Partner_Cloud,500.05,48704,843,Partner / Referral,Partner_Cloud
+696,2025-12-10,Partner / Referral,PAR_8676,Referral_User,509.37,102378,1929,Partner / Referral,Referral_User
+697,2025-12-10,Founder / Exec Network,FOU_2721,Exec_Roundtable,224.45,45271,1067,Founder / Exec Network,Exec_Roundtable
+698,2025-12-10,Founder / Exec Network,FOU_7149,Founder_Network,210.75,28185,737,Founder / Exec Network,Founder_Network
+699,2025-12-10,Webinar / Event,WEB_7068,Webinar_AI_Native,1034.25,166657,1962,Webinar / Event,Webinar_AI_Native
+700,2025-12-10,Webinar / Event,WEB_7068,Webinar_AI_Native,628.96,67129,806,Webinar / Event,Webinar_AI_Native
+701,2025-12-17,Paid Search,PAI_1276,PS_AI_Workflows,2267.22,316439,11060,Paid Search,PS_AI_Workflows
+702,2025-12-17,Paid Search,PAI_1276,PS_AI_Workflows,1960.97,350022,12360,Paid Search,PS_AI_Workflows
+703,2025-12-17,LinkedIn Paid,LIN_4802,LI_AI_Ops,2046.33,219110,1993,LinkedIn Paid,LI_AI_Ops
+704,2025-12-17,LinkedIn Paid,LIN_4802,LI_AI_Ops,2275.58,221473,1978,LinkedIn Paid,LI_AI_Ops
+705,2025-12-17,Instagram Ads,PAI_5951,PSOC_Retarget,799.68,69227,942,Paid Social,PSOC_Retarget
+706,2025-12-17,Instagram Ads,PAI_9336,psoc_ai_teams,1386.59,197150,2765,Paid Social,psoc_ai_teams
+707,2025-12-17,Organic / Content,ORG_5464,Thought_Leadership,739.32,159836,3098,Organic / Content,Thought_Leadership
+708,2025-12-17,Organic / Content,ORG_4936,SEO_Growth,699.4,147880,2933,Organic / Content,SEO_Growth
+709,2025-12-17,Partner / Referral,PAR_7155,Partner_Agency,500.13,90076,1667,Partner / Referral,Partner_Agency
+710,2025-12-17,Partner / Referral,PAR_7155,Partner_Agency,653.27,91034,1677,Partner / Referral,Partner_Agency
+711,2025-12-17,Founder / Exec Network,FOU_7149,Founder_Network,215.06,41252,1058,Founder / Exec Network,Founder_Network
+712,2025-12-17,Founder / Exec Network,FOU_2721,Exec_Roundtable,241.11,30607,809,Founder / Exec Network,Exec_Roundtable
+713,2025-12-17,Webinar / Event,WEB_2728,Virtual_Workshop,1247.08,145600,1760,Webinar / Event,Virtual_Workshop
+714,2025-12-17,Webinar / Event,WEB_2728,Virtual_Workshop,830.88,138770,1683,Webinar / Event,Virtual_Workshop
+715,2025-12-24,Paid Search,PAI_5881,PS_Analytics,1921.53,240070,8362,Paid Search,PS_Analytics
+716,2025-12-24,Paid Search,PAI_1276,PS_AI_Workflows,1716.4,271024,9412,Paid Search,PS_AI_Workflows
+717,2025-12-24,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1394.38,136165,1141,LinkedIn Paid,LI_Product_Leaders
+718,2025-12-24,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1585.25,167479,1524,LinkedIn Paid,LI_Product_Leaders
+719,2025-12-24,Instagram Ads,PAI_5951,PSOC_Retarget,1221.06,127495,1688,Paid Social,PSOC_Retarget
+720,2025-12-24,Facebook Ads,PAI_9202,PSOC_Productivity,2108.63,462218,6602,Paid Social,PSOC_Productivity
+721,2025-12-24,Organic / Content,ORG_4936,SEO_Growth,800.35,79661,1600,Organic / Content,SEO_Growth
+722,2025-12-24,Organic / Content,ORG_5464,Thought_Leadership,803.78,92997,1858,Organic / Content,Thought_Leadership
+723,2025-12-24,Partner / Referral,PAR_8676,Referral_User,579.74,106149,1838,Partner / Referral,Referral_User
+724,2025-12-24,Partner / Referral,PAR_8676,Referral_User,479.54,53150,931,Partner / Referral,Referral_User
+725,2025-12-24,Founder / Exec Network,FOU_2721,Exec_Roundtable,226.39,36157,921,Founder / Exec Network,Exec_Roundtable
+726,2025-12-24,Founder / Exec Network,FOU_7149,Founder_Network,208.48,32421,868,Founder / Exec Network,Founder_Network
+727,2025-12-24,Webinar / Event,WEB_0047,Conference_Followup,955.07,120555,1479,Webinar / Event,Conference_Followup
+728,2025-12-24,Webinar / Event,WEB_7068,Webinar_AI_Native,1101.3,122203,1501,Webinar / Event,Webinar_AI_Native
+729,2025-12-31,Paid Search,PAI_1276,PS_AI_Workflows,1864.98,230054,8098,Paid Search,PS_AI_Workflows
+730,2025-12-31,Paid Search,PAI_1276,PS_AI_Workflows,1944.92,334924,11593,Paid Search,PS_AI_Workflows
+731,2025-12-31,LinkedIn Paid,LIN_2201,LI_Midmarket,1595.45,257204,2267,LinkedIn Paid,LI_Midmarket
+732,2025-12-31,LinkedIn Paid,LIN_2201,LI_Midmarket,1251.07,100772,916,LinkedIn Paid,LI_Midmarket
+733,2025-12-31,Facebook Ads,PAI_5951,PSOC_Retarget,690.73,71961,1049,Paid Social,PSOC_Retarget
+734,2025-12-31,Meta Paid,PAI_9336,PSOC_AI_Teams,1554.33,197705,2728,Paid Social,PSOC_AI_Teams
+735,2025-12-31,Organic / Content,ORG_5464,Thought_Leadership,686.11,145779,2908,Organic / Content,Thought_Leadership
+736,2025-12-31,Organic / Content,ORG_4936,SEO_Growth,737.9,87962,1727,Organic / Content,SEO_Growth
+737,2025-12-31,Partner / Referral,PAR_8676,Referral_User,559.19,122814,2194,Partner / Referral,Referral_User
+738,2025-12-31,Partner / Referral,PAR_8676,Referral_User,592.45,99020,1836,Partner / Referral,Referral_User
+739,2025-12-31,Founder / Exec Network,FOU_2721,Exec_Roundtable,212.84,22077,561,Founder / Exec Network,Exec_Roundtable
+740,2025-12-31,Founder / Exec Network,FOU_2721,Exec_Roundtable,216.59,44151,1108,Founder / Exec Network,Exec_Roundtable
+741,2025-12-31,Webinar / Event,WEB_7068,Webinar_AI_Native,635.21,62966,759,Webinar / Event,Webinar_AI_Native
+742,2025-12-31,Webinar / Event,WEB_0047,Conference_Followup,510.76,67801,820,Webinar / Event,Conference_Followup
+743,2026-01-07,Paid Search,PAI_5881,PS_Analytics,1559.5,175323,6143,Paid Search,PS_Analytics
+744,2026-01-07,Paid Search,PAI_1749,PS_Brand,2263.73,347195,12155,Paid Search,PS_Brand
+745,2026-01-07,LinkedIn Paid,LIN_2201,LI_Midmarket,2178.71,239130,2129,LinkedIn Paid,LI_Midmarket
+746,2026-01-07,LinkedIn Paid,LIN_2201,LI_Midmarket,1833.05,339226,2971,LinkedIn Paid,LI_Midmarket
+747,2026-01-07,Paid Social,PAI_5951,PSOC_Retarget,1669.13,278149,3873,Paid Social,PSOC_Retarget
+748,2026-01-07,Meta Paid,PAI_9202,PSOC_Productivity,1630.24,227642,3189,Paid Social,PSOC_Productivity
+749,2026-01-07,Organic / Content,ORG_4936,SEO_Growth,639.95,127452,2464,Organic / Content,SEO_Growth
+750,2026-01-07,Organic / Content,ORG_5464,Thought_Leadership,674.44,61103,1190,Organic / Content,Thought_Leadership
+751,2026-01-07,Partner / Referral,PAR_8676,Referral_User,688.03,66679,1202,Partner / Referral,Referral_User
+752,2026-01-07,Partner / Referral,PAR_4158,Partner_Cloud,524.31,61704,1079,Partner / Referral,Partner_Cloud
+753,2026-01-07,Founder / Exec Network,FOU_2721,Exec_Roundtable,266.64,26548,697,Founder / Exec Network,Exec_Roundtable
+754,2026-01-07,Founder / Exec Network,FOU_7149,Founder_Network,206.97,37251,909,Founder / Exec Network,Founder_Network
+755,2026-01-07,Webinar / Event,WEB_0047,Conference_Followup,1016.01,158459,2010,Webinar / Event,Conference_Followup
+756,2026-01-07,Webinar / Event,WEB_7068,Webinar_AI_Native,908.55,181020,2121,Webinar / Event,Webinar_AI_Native
+757,2026-01-14,Paid Search,PAI_1749,PS_Brand,2492.87,217763,7698,Paid Search,PS_Brand
+758,2026-01-14,Paid Search,PAI_1276,PS_AI_Workflows,2373.76,294566,10378,Paid Search,PS_AI_Workflows
+759,2026-01-14,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2147.42,195380,1687,LinkedIn Paid,LI_Product_Leaders
+760,2026-01-14,LinkedIn Paid,LIN_2201,LI_Midmarket,1286.3,135580,1138,LinkedIn Paid,LI_Midmarket
+761,2026-01-14,Paid Social,PAI_9336,PSOC_AI_Teams,1920.28,212956,3007,Paid Social,PSOC_AI_Teams
+762,2026-01-14,Meta Paid,PAI_5951,PSOC_Retarget,692.4,76672,1046,Paid Social,PSOC_Retarget
+763,2026-01-14,Organic / Content,ORG_4936,SEO_Growth,796.13,135952,2683,Organic / Content,SEO_Growth
+764,2026-01-14,Organic / Content,ORG_3641,Content_AI_Work,707.55,94317,1899,Organic / Content,Content_AI_Work
+765,2026-01-14,Partner / Referral,PAR_4158,Partner_Cloud,434.91,57923,1086,Partner / Referral,Partner_Cloud
+766,2026-01-14,Partner / Referral,PAR_7155,Partner_Agency,505.9,57072,1031,Partner / Referral,Partner_Agency
+767,2026-01-14,Founder / Exec Network,FOU_2721,Exec_Roundtable,202.04,31174,835,Founder / Exec Network,Exec_Roundtable
+768,2026-01-14,Founder / Exec Network,FOU_7149,Founder_Network,236.95,20410,511,Founder / Exec Network,Founder_Network
+769,2026-01-14,Webinar / Event,WEB_2728,Virtual_Workshop,837.93,97765,1189,Webinar / Event,Virtual_Workshop
+770,2026-01-14,Webinar / Event,WEB_0047,Conference_Followup,915.85,172053,2037,Webinar / Event,Conference_Followup
+771,2026-01-21,Paid Search,PAI_5881,PS_Analytics,2156.38,319438,11273,Paid Search,PS_Analytics
+772,2026-01-21,Paid Search,PAI_1749,PS_Brand,2689.9,579297,20310,Paid Search,PS_Brand
+773,2026-01-21,LinkedIn Paid,LIN_4802,LI_AI_Ops,1838.43,196318,1736,LinkedIn Paid,LI_AI_Ops
+774,2026-01-21,LinkedIn Paid,LIN_4802,LI_AI_Ops,1331.64,264953,2444,LinkedIn Paid,LI_AI_Ops
+775,2026-01-21,paid_social,PAI_9202,PSOC_Productivity,1829.2,322081,4609,Paid Social,PSOC_Productivity
+776,2026-01-21,Meta Paid,PAI_5951,PSOC_Retarget,1855.38,238063,3239,Paid Social,PSOC_Retarget
+777,2026-01-21,Organic / Content,ORG_3641,Content_AI_Work,765.9,108505,2192,Organic / Content,Content_AI_Work
+778,2026-01-21,Organic / Content,ORG_3641,Content_AI_Work,775.76,67412,1341,Organic / Content,Content_AI_Work
+779,2026-01-21,Partner / Referral,PAR_4158,Partner_Cloud,435.73,67148,1224,Partner / Referral,Partner_Cloud
+780,2026-01-21,Partner / Referral,PAR_4158,Partner_Cloud,574.43,60513,1074,Partner / Referral,Partner_Cloud
+781,2026-01-21,Founder / Exec Network,FOU_2721,Exec_Roundtable,213.04,41442,1068,Founder / Exec Network,Exec_Roundtable
+782,2026-01-21,Founder / Exec Network,FOU_2721,Exec_Roundtable,222.67,37464,901,Founder / Exec Network,Exec_Roundtable
+783,2026-01-21,Webinar / Event,WEB_7068,Webinar_AI_Native,801.51,173451,2154,Webinar / Event,Webinar_AI_Native
+784,2026-01-21,Webinar / Event,WEB_0047,Conference_Followup,768.99,96692,1154,Webinar / Event,Conference_Followup
+785,2026-01-28,Paid Search,PAI_5881,PS_Analytics,1716.43,174041,5974,Paid Search,PS_Analytics
+786,2026-01-28,Paid Search,PAI_1276,PS_AI_Workflows,1342.49,283807,10038,Paid Search,PS_AI_Workflows
+787,2026-01-28,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1350.11,117136,1078,LinkedIn Paid,LI_Product_Leaders
+788,2026-01-28,LinkedIn Paid,LIN_2201,LI_Midmarket,2093.83,204457,1809,LinkedIn Paid,LI_Midmarket
+789,2026-01-28,Instagram Ads,PAI_9202,PSOC_Productivity,1126.34,187963,2626,Paid Social,PSOC_Productivity
+790,2026-01-28,paid_social,PAI_9336,PSOC_AI_Teams,1566.3,147882,2082,Paid Social,PSOC_AI_Teams
+791,2026-01-28,Organic / Content,ORG_3641,Content_AI_Work,732.25,66108,1392,Organic / Content,Content_AI_Work
+792,2026-01-28,Organic / Content,ORG_3641,Content_AI_Work,721.48,86852,1672,Organic / Content,Content_AI_Work
+793,2026-01-28,Partner / Referral,PAR_7155,Partner_Agency,468.47,56307,999,Partner / Referral,Partner_Agency
+794,2026-01-28,Partner / Referral,PAR_8676,Referral_User,553.4,44982,832,Partner / Referral,Referral_User
+795,2026-01-28,Founder / Exec Network,FOU_2721,Exec_Roundtable,222.82,26282,681,Founder / Exec Network,Exec_Roundtable
+796,2026-01-28,Founder / Exec Network,FOU_2721,Exec_Roundtable,183.1,29293,721,Founder / Exec Network,Exec_Roundtable
+797,2026-01-28,Webinar / Event,WEB_7068,Webinar_AI_Native,740.32,67150,803,Webinar / Event,Webinar_AI_Native
+798,2026-01-28,Webinar / Event,WEB_2728,Virtual_Workshop,888.41,134280,1657,Webinar / Event,Virtual_Workshop
+799,2026-02-04,Paid Search,PAI_1749,PS_Brand,1485.65,169279,5946,Paid Search,PS_Brand
+800,2026-02-04,Paid Search,PAI_1276,PS_AI_Workflows,1914.16,248064,8664,Paid Search,PS_AI_Workflows
+801,2026-02-04,LinkedIn Paid,LIN_4802,LI_AI_Ops,1476.31,140692,1332,LinkedIn Paid,LI_AI_Ops
+802,2026-02-04,LinkedIn Paid,LIN_4802,LI_AI_Ops,1531.12,133984,1222,LinkedIn Paid,LI_AI_Ops
+803,2026-02-04,Paid Social,PAI_9336,PSOC_AI_Teams,1426.59,119239,1733,Paid Social,PSOC_AI_Teams
+804,2026-02-04,Meta Paid,PAI_9202,PSOC_Productivity,2256.28,412259,5811,Paid Social,PSOC_Productivity
+805,2026-02-04,Organic / Content,ORG_3641,Content_AI_Work,559.29,86342,1715,Organic / Content,Content_AI_Work
+806,2026-02-04,Organic / Content,ORG_5464,Thought_Leadership,509.64,84519,1724,Organic / Content,Thought_Leadership
+807,2026-02-04,Partner / Referral,PAR_8676,Referral_User,428.28,50325,855,Partner / Referral,Referral_User
+808,2026-02-04,Partner / Referral,PAR_7155,Partner_Agency,615.07,52097,931,Partner / Referral,Partner_Agency
+809,2026-02-04,Founder / Exec Network,FOU_7149,Founder_Network,208.55,22855,577,Founder / Exec Network,Founder_Network
+810,2026-02-04,Founder / Exec Network,FOU_2721,Exec_Roundtable,248.29,53187,1328,Founder / Exec Network,Exec_Roundtable
+811,2026-02-04,Webinar / Event,WEB_0047,Conference_Followup,996.6,105785,1265,Webinar / Event,Conference_Followup
+812,2026-02-04,Webinar / Event,WEB_0047,Conference_Followup,754.52,118301,1388,Webinar / Event,Conference_Followup
+813,2026-02-11,Paid Search,PAI_5881,PS_Analytics,2779.55,272769,9569,Paid Search,PS_Analytics
+814,2026-02-11,Paid Search,PAI_1749,PS_Brand,2706.76,537473,18784,Paid Search,PS_Brand
+815,2026-02-11,LinkedIn Paid,LIN_2201,LI_Midmarket,1796.43,166663,1488,LinkedIn Paid,LI_Midmarket
+816,2026-02-11,LinkedIn Paid,LIN_4802,LI_AI_Ops,1217.23,98662,843,LinkedIn Paid,LI_AI_Ops
+817,2026-02-11,Meta Paid,PAI_5951,PSOC_Retarget,1762.96,309413,4318,Paid Social,PSOC_Retarget
+818,2026-02-11,Facebook Ads,PAI_9336,PSOC_AI_Teams,1817.47,342534,4722,Paid Social,PSOC_AI_Teams
+819,2026-02-11,Organic / Content,ORG_5464,Thought_Leadership,642.18,123471,2428,Organic / Content,Thought_Leadership
+820,2026-02-11,Organic / Content,ORG_4936,SEO_Growth,694.51,146356,2953,Organic / Content,SEO_Growth
+821,2026-02-11,Partner / Referral,PAR_4158,Partner_Cloud,528.72,109153,1978,Partner / Referral,Partner_Cloud
+822,2026-02-11,Partner / Referral,PAR_7155,Partner_Agency,549.3,55965,1020,Partner / Referral,Partner_Agency
+823,2026-02-11,Founder / Exec Network,FOU_7149,Founder_Network,198.0,20739,540,Founder / Exec Network,Founder_Network
+824,2026-02-11,Founder / Exec Network,FOU_7149,Founder_Network,223.41,24010,641,Founder / Exec Network,Founder_Network
+825,2026-02-11,Webinar / Event,WEB_7068,Webinar_AI_Native,586.31,65536,725,Webinar / Event,Webinar_AI_Native
+826,2026-02-11,Webinar / Event,WEB_7068,Webinar_AI_Native,924.83,120154,1423,Webinar / Event,Webinar_AI_Native
+827,2026-02-18,Paid Search,PAI_1276,PS_AI_Workflows,1925.3,316721,11225,Paid Search,PS_AI_Workflows
+828,2026-02-18,Paid Search,PAI_1749,PS_Brand,2751.92,270495,9471,Paid Search,PS_Brand
+829,2026-02-18,LinkedIn Paid,LIN_4802,LI_AI_Ops,2105.77,382484,3392,LinkedIn Paid,LI_AI_Ops
+830,2026-02-18,LinkedIn Paid,LIN_2201,LI_Midmarket,2028.05,404354,3558,LinkedIn Paid,LI_Midmarket
+831,2026-02-18,Instagram Ads,PAI_5951,PSOC_Retarget,1696.58,239133,3348,Paid Social,PSOC_Retarget
+832,2026-02-18,Meta Paid,PAI_5951,PSOC_Retarget,1461.59,135012,1875,Paid Social,PSOC_Retarget
+833,2026-02-18,Organic / Content,ORG_4936,SEO_Growth,608.5,70534,1394,Organic / Content,SEO_Growth
+834,2026-02-18,Organic / Content,ORG_5464,Thought_Leadership,618.01,52993,1042,Organic / Content,Thought_Leadership
+835,2026-02-18,Partner / Referral,PAR_4158,Partner_Cloud,712.63,84475,1482,Partner / Referral,Partner_Cloud
+836,2026-02-18,Partner / Referral,PAR_7155,Partner_Agency,557.87,99490,1819,Partner / Referral,Partner_Agency
+837,2026-02-18,Founder / Exec Network,FOU_7149,Founder_Network,238.44,46159,1136,Founder / Exec Network,Founder_Network
+838,2026-02-18,Founder / Exec Network,FOU_7149,Founder_Network,195.2,41160,1033,Founder / Exec Network,Founder_Network
+839,2026-02-18,Webinar / Event,WEB_0047,Conference_Followup,873.69,85737,1007,Webinar / Event,Conference_Followup
+840,2026-02-18,Webinar / Event,WEB_7068,Webinar_AI_Native,1133.99,161436,1959,Webinar / Event,Webinar_AI_Native
+841,2026-02-25,Paid Search,PAI_5881,PS_Analytics,2016.79,169807,5932,Paid Search,PS_Analytics
+842,2026-02-25,Paid Search,PAI_5881,PS_Analytics,2213.39,386212,13400,Paid Search,PS_Analytics
+843,2026-02-25,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2061.29,372286,3393,LinkedIn Paid,LI_Product_Leaders
+844,2026-02-25,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2724.6,235439,2111,LinkedIn Paid,LI_Product_Leaders
+845,2026-02-25,paid_social,PAI_9202,PSOC_Productivity,1754.76,365475,5212,Paid Social,PSOC_Productivity
+846,2026-02-25,Instagram Ads,PAI_9336,PSOC_AI_Teams,1731.57,257105,3616,Paid Social,PSOC_AI_Teams
+847,2026-02-25,Organic / Content,ORG_3641,Content_AI_Work,830.24,150178,2997,Organic / Content,Content_AI_Work
+848,2026-02-25,Organic / Content,ORG_3641,Content_AI_Work,845.44,93847,1880,Organic / Content,Content_AI_Work
+849,2026-02-25,Partner / Referral,PAR_4158,Partner_Cloud,498.92,70956,1360,Partner / Referral,Partner_Cloud
+850,2026-02-25,Partner / Referral,PAR_8676,Referral_User,617.71,110208,1853,Partner / Referral,Referral_User
+851,2026-02-25,Founder / Exec Network,FOU_2721,Exec_Roundtable,213.48,25724,662,Founder / Exec Network,Exec_Roundtable
+852,2026-02-25,Founder / Exec Network,FOU_2721,Exec_Roundtable,226.6,32842,862,Founder / Exec Network,Exec_Roundtable
+853,2026-02-25,Webinar / Event,WEB_2728,Virtual_Workshop,1077.06,107525,1326,Webinar / Event,Virtual_Workshop
+854,2026-02-25,Webinar / Event,WEB_7068,Webinar_AI_Native,1051.4,225826,2846,Webinar / Event,Webinar_AI_Native
+855,2026-03-04,Paid Search,PAI_1749,PS_Brand,1758.69,377288,13071,Paid Search,PS_Brand
+856,2026-03-04,Paid Search,PAI_5881,PS_Analytics,2669.28,524754,18204,Paid Search,PS_Analytics
+857,2026-03-04,LinkedIn Paid,LIN_4802,LI_AI_Ops,1674.27,157988,1392,LinkedIn Paid,LI_AI_Ops
+858,2026-03-04,LinkedIn Paid,LIN_4802,LI_AI_Ops,2173.22,384640,3342,LinkedIn Paid,LI_AI_Ops
+859,2026-03-04,Meta Paid,PAI_9202,PSOC_Productivity,1442.92,300349,4352,Paid Social,PSOC_Productivity
+860,2026-03-04,Meta Paid,PAI_5951,PSOC_Retarget,1524.67,191218,2665,Paid Social,PSOC_Retarget
+861,2026-03-04,Organic / Content,ORG_5464,Thought_Leadership,662.33,140719,2826,Organic / Content,Thought_Leadership
+862,2026-03-04,Organic / Content,ORG_4936,SEO_Growth,930.41,164588,3258,Organic / Content,SEO_Growth
+863,2026-03-04,Partner / Referral,PAR_4158,Partner_Cloud,634.55,133106,2520,Partner / Referral,Partner_Cloud
+864,2026-03-04,Partner / Referral,PAR_8676,Referral_User,438.99,84109,1470,Partner / Referral,Referral_User
+865,2026-03-04,Founder / Exec Network,FOU_7149,Founder_Network,228.12,40739,1035,Founder / Exec Network,Founder_Network
+866,2026-03-04,Founder / Exec Network,FOU_2721,Exec_Roundtable,183.41,17505,442,Founder / Exec Network,Exec_Roundtable
+867,2026-03-04,Webinar / Event,WEB_2728,Virtual_Workshop,990.42,90111,1101,Webinar / Event,Virtual_Workshop
+868,2026-03-04,Webinar / Event,WEB_0047,Conference_Followup,824.15,179030,2162,Webinar / Event,Conference_Followup
+869,2026-03-11,Paid Search,PAI_1276,PS_AI_Workflows,2152.03,388099,13410,Paid Search,PS_AI_Workflows
+870,2026-03-11,Paid Search,PAI_1749,PS_Brand,1742.73,338553,11745,Paid Search,PS_Brand
+871,2026-03-11,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1276.5,268066,2341,LinkedIn Paid,LI_Product_Leaders
+872,2026-03-11,LinkedIn Paid,LIN_4802,LI_AI_Ops,1656.79,225582,2091,LinkedIn Paid,LI_AI_Ops
+873,2026-03-11,Paid Social,PAI_9202,PSOC_Productivity,1170.42,157878,2225,Paid Social,PSOC_Productivity
+874,2026-03-11,Instagram Ads,PAI_5951,PSOC_Retarget,1636.31,198162,2820,Paid Social,PSOC_Retarget
+875,2026-03-11,Organic / Content,ORG_4936,SEO_Growth,743.97,79683,1546,Organic / Content,SEO_Growth
+876,2026-03-11,Organic / Content,ORG_5464,Thought_Leadership,760.62,110703,2312,Organic / Content,Thought_Leadership
+877,2026-03-11,Partner / Referral,PAR_8676,Referral_User,380.99,73146,1308,Partner / Referral,Referral_User
+878,2026-03-11,Partner / Referral,PAR_4158,Partner_Cloud,571.74,92228,1635,Partner / Referral,Partner_Cloud
+879,2026-03-11,Founder / Exec Network,FOU_7149,Founder_Network,229.38,23769,600,Founder / Exec Network,Founder_Network
+880,2026-03-11,Founder / Exec Network,FOU_2721,Exec_Roundtable,213.16,34051,822,Founder / Exec Network,Exec_Roundtable
+881,2026-03-11,Webinar / Event,WEB_0047,Conference_Followup,926.65,139490,1668,Webinar / Event,Conference_Followup
+882,2026-03-11,Webinar / Event,WEB_0047,Conference_Followup,900.31,97980,1164,Webinar / Event,Conference_Followup
+883,2026-03-18,Paid Search,PAI_1276,PS_AI_Workflows,2208.13,437595,15457,Paid Search,PS_AI_Workflows
+884,2026-03-18,Paid Search,PAI_1749,PS_Brand,2755.65,421707,14700,Paid Search,PS_Brand
+885,2026-03-18,LinkedIn Paid,LIN_2201,LI_Midmarket,1339.75,197444,1765,LinkedIn Paid,LI_Midmarket
+886,2026-03-18,LinkedIn Paid,LIN_4802,LI_AI_Ops,1044.78,95269,816,LinkedIn Paid,LI_AI_Ops
+887,2026-03-18,Facebook Ads,PAI_9336,PSOC_AI_Teams,488.24,106087,1489,Paid Social,PSOC_AI_Teams
+888,2026-03-18,paid_social,PAI_9336,PSOC_AI_Teams,1835.47,222818,3138,Paid Social,PSOC_AI_Teams
+889,2026-03-18,Organic / Content,ORG_4936,SEO_Growth,699.1,60050,1229,Organic / Content,SEO_Growth
+890,2026-03-18,Organic / Content,ORG_3641,Content_AI_Work,723.17,140360,2775,Organic / Content,Content_AI_Work
+891,2026-03-18,Partner / Referral,PAR_7155,Partner_Agency,591.89,128451,2282,Partner / Referral,Partner_Agency
+892,2026-03-18,Partner / Referral,PAR_8676,Referral_User,433.48,63616,1179,Partner / Referral,Referral_User
+893,2026-03-18,Founder / Exec Network,FOU_2721,Exec_Roundtable,246.34,24957,659,Founder / Exec Network,Exec_Roundtable
+894,2026-03-18,Founder / Exec Network,FOU_2721,Exec_Roundtable,207.63,17236,406,Founder / Exec Network,Exec_Roundtable
+895,2026-03-18,Webinar / Event,WEB_2728,Virtual_Workshop,752.0,111166,1379,Webinar / Event,Virtual_Workshop
+896,2026-03-18,Webinar / Event,WEB_7068,Webinar_AI_Native,1046.6,225295,2703,Webinar / Event,Webinar_AI_Native
+897,2026-03-25,Paid Search,PAI_1749,PS_Brand,2230.19,372777,13074,Paid Search,PS_Brand
+898,2026-03-25,Paid Search,PAI_1276,PS_AI_Workflows,2490.77,213642,7462,Paid Search,PS_AI_Workflows
+899,2026-03-25,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2025.0,336870,3097,LinkedIn Paid,LI_Product_Leaders
+900,2026-03-25,LinkedIn Paid,LIN_2201,LI_Midmarket,1530.2,138246,1335,LinkedIn Paid,LI_Midmarket
+901,2026-03-25,Paid Social,PAI_9336,PSOC_AI_Teams,1341.97,227569,3116,Paid Social,PSOC_AI_Teams
+902,2026-03-25,Facebook Ads,PAI_9202,PSOC_Productivity,1922.62,331072,4644,Paid Social,PSOC_Productivity
+903,2026-03-25,Organic / Content,ORG_3641,Content_AI_Work,833.63,72586,1429,Organic / Content,Content_AI_Work
+904,2026-03-25,Organic / Content,ORG_4936,SEO_Growth,741.29,142139,2793,Organic / Content,SEO_Growth
+905,2026-03-25,Partner / Referral,PAR_4158,Partner_Cloud,541.96,109898,2011,Partner / Referral,Partner_Cloud
+906,2026-03-25,Partner / Referral,PAR_8676,Referral_User,651.2,124649,2226,Partner / Referral,Referral_User
+907,2026-03-25,Founder / Exec Network,FOU_7149,Founder_Network,244.86,22645,555,Founder / Exec Network,Founder_Network
+908,2026-03-25,Founder / Exec Network,FOU_7149,Founder_Network,228.84,47792,1236,Founder / Exec Network,Founder_Network
+909,2026-03-25,Webinar / Event,WEB_2728,Virtual_Workshop,960.1,188369,2212,Webinar / Event,Virtual_Workshop
+910,2026-03-25,Webinar / Event,WEB_2728,Virtual_Workshop,499.96,87088,1028,Webinar / Event,Virtual_Workshop
+911,2026-04-01,Paid Search,PAI_1276,PS_AI_Workflows,2457.54,415576,14454,Paid Search,PS_AI_Workflows
+912,2026-04-01,Paid Search,PAI_5881,PS_Analytics,2441.53,385360,13599,Paid Search,PS_Analytics
+913,2026-04-01,LinkedIn Paid,LIN_2201,LI_Midmarket,1919.3,411516,3738,LinkedIn Paid,LI_Midmarket
+914,2026-04-01,LinkedIn Paid,LIN_2201,LI_Midmarket,2097.42,294743,2776,LinkedIn Paid,LI_Midmarket
+915,2026-04-01,paid_social,PAI_5951,PSOC_Retarget,2297.7,345686,4846,Paid Social,PSOC_Retarget
+916,2026-04-01,Instagram Ads,PAI_9336,PSOC_AI_Teams,1481.09,260007,3635,Paid Social,PSOC_AI_Teams
+917,2026-04-01,Organic / Content,ORG_4936,SEO_Growth,621.57,84599,1675,Organic / Content,SEO_Growth
+918,2026-04-01,Organic / Content,ORG_5464,Thought_Leadership,691.97,84904,1721,Organic / Content,Thought_Leadership
+919,2026-04-01,Partner / Referral,PAR_8676,Referral_User,511.39,42611,805,Partner / Referral,Referral_User
+920,2026-04-01,Partner / Referral,PAR_7155,Partner_Agency,643.92,123430,2204,Partner / Referral,Partner_Agency
+921,2026-04-01,Founder / Exec Network,FOU_2721,Exec_Roundtable,240.92,32416,795,Founder / Exec Network,Exec_Roundtable
+922,2026-04-01,Founder / Exec Network,FOU_2721,Exec_Roundtable,219.27,45313,1123,Founder / Exec Network,Exec_Roundtable
+923,2026-04-01,Webinar / Event,WEB_7068,Webinar_AI_Native,1085.0,132007,1589,Webinar / Event,Webinar_AI_Native
+924,2026-04-01,Webinar / Event,WEB_0047,Conference_Followup,1075.45,178177,2098,Webinar / Event,Conference_Followup
+925,2026-04-08,Paid Search,PAI_1276,PS_AI_Workflows,2119.56,213372,7577,Paid Search,PS_AI_Workflows
+926,2026-04-08,Paid Search,PAI_1749,PS_Brand,1851.88,405253,14124,Paid Search,PS_Brand
+927,2026-04-08,LinkedIn Paid,LIN_4802,LI_AI_Ops,1133.14,100404,926,LinkedIn Paid,LI_AI_Ops
+928,2026-04-08,LinkedIn Paid,LIN_2201,LI_Midmarket,1979.26,396480,3562,LinkedIn Paid,LI_Midmarket
+929,2026-04-08,paid_social,PAI_5951,PSOC_Retarget,1322.21,277577,3852,Paid Social,PSOC_Retarget
+930,2026-04-08,Instagram Ads,PAI_9336,PSOC_AI_Teams,1595.55,323155,4587,Paid Social,PSOC_AI_Teams
+931,2026-04-08,Organic / Content,ORG_4936,SEO_Growth,672.1,83648,1658,Organic / Content,SEO_Growth
+932,2026-04-08,Organic / Content,ORG_3641,Content_AI_Work,726.72,118539,2278,Organic / Content,Content_AI_Work
+933,2026-04-08,Partner / Referral,PAR_4158,Partner_Cloud,520.2,49287,875,Partner / Referral,Partner_Cloud
+934,2026-04-08,Partner / Referral,PAR_7155,Partner_Agency,615.32,112224,2044,Partner / Referral,Partner_Agency
+935,2026-04-08,Founder / Exec Network,FOU_7149,Founder_Network,199.99,31431,750,Founder / Exec Network,Founder_Network
+936,2026-04-08,Founder / Exec Network,FOU_7149,Founder_Network,228.36,45432,1116,Founder / Exec Network,Founder_Network
+937,2026-04-08,Webinar / Event,WEB_2728,Virtual_Workshop,850.37,123467,1495,Webinar / Event,Virtual_Workshop
+938,2026-04-08,Webinar / Event,WEB_2728,Virtual_Workshop,919.86,96387,1185,Webinar / Event,Virtual_Workshop
+939,2026-04-15,Paid Search,PAI_1276,PS_AI_Workflows,3063.96,655023,22894,Paid Search,PS_AI_Workflows
+940,2026-04-15,Paid Search,PAI_1276,PS_AI_Workflows,2554.44,293272,10209,Paid Search,PS_AI_Workflows
+941,2026-04-15,LinkedIn Paid,LIN_4802,LI_AI_Ops,2193.2,176074,1551,LinkedIn Paid,LI_AI_Ops
+942,2026-04-15,LinkedIn Paid,LIN_2201,LI_Midmarket,1658.19,193671,1738,LinkedIn Paid,LI_Midmarket
+943,2026-04-15,Facebook Ads,PAI_9336,PSOC_AI_Teams,1011.95,155164,2257,Paid Social,PSOC_AI_Teams
+944,2026-04-15,Facebook Ads,PAI_9336,PSOC-AI-Teams,1802.89,342848,4862,Paid Social,PSOC_AI_Teams
+945,2026-04-15,Organic / Content,ORG_5464,Thought_Leadership,686.23,107968,2179,Organic / Content,Thought_Leadership
+946,2026-04-15,Organic / Content,ORG_4936,SEO_Growth,764.07,74756,1444,Organic / Content,SEO_Growth
+947,2026-04-15,Partner / Referral,PAR_4158,Partner_Cloud,697.81,118972,2103,Partner / Referral,Partner_Cloud
+948,2026-04-15,Partner / Referral,PAR_8676,Referral_User,487.66,82329,1526,Partner / Referral,Referral_User
+949,2026-04-15,Founder / Exec Network,FOU_7149,Founder_Network,184.12,37634,973,Founder / Exec Network,Founder_Network
+950,2026-04-15,Founder / Exec Network,FOU_2721,Exec_Roundtable,223.71,34170,852,Founder / Exec Network,Exec_Roundtable
+951,2026-04-15,Webinar / Event,WEB_7068,Webinar_AI_Native,1150.11,164401,1980,Webinar / Event,Webinar_AI_Native
+952,2026-04-15,Webinar / Event,WEB_0047,Conference_Followup,1079.09,177781,2163,Webinar / Event,Conference_Followup
+953,2026-04-22,Paid Search,PAI_1276,PS_AI_Workflows,2645.67,553089,19404,Paid Search,PS_AI_Workflows
+954,2026-04-22,Paid Search,PAI_5881,PS_Analytics,2740.32,308270,10675,Paid Search,PS_Analytics
+955,2026-04-22,LinkedIn Paid,LIN_2201,LI_Midmarket,1537.47,260748,2326,LinkedIn Paid,LI_Midmarket
+956,2026-04-22,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1104.66,188769,1653,LinkedIn Paid,LI_Product_Leaders
+957,2026-04-22,Instagram Ads,PAI_5951,PSOC_Retarget,1801.01,314348,4374,Paid Social,PSOC_Retarget
+958,2026-04-22,Instagram Ads,PAI_5951,PSOC_Retarget,1143.58,197756,2910,Paid Social,PSOC_Retarget
+959,2026-04-22,Organic / Content,ORG_3641,Content_AI_Work,708.55,59306,1205,Organic / Content,Content_AI_Work
+960,2026-04-22,Organic / Content,ORG_5464,Thought_Leadership,960.0,169434,3286,Organic / Content,Thought_Leadership
+961,2026-04-22,Partner / Referral,PAR_8676,Referral_User,558.96,83134,1431,Partner / Referral,Referral_User
+962,2026-04-22,Partner / Referral,PAR_7155,Partner_Agency,584.97,111666,2002,Partner / Referral,Partner_Agency
+963,2026-04-22,Founder / Exec Network,FOU_2721,Exec_Roundtable,236.64,51694,1278,Founder / Exec Network,Exec_Roundtable
+964,2026-04-22,Founder / Exec Network,FOU_7149,Founder_Network,205.54,39001,966,Founder / Exec Network,Founder_Network
+965,2026-04-22,Webinar / Event,WEB_0047,Conference_Followup,1096.82,228816,2665,Webinar / Event,Conference_Followup
+966,2026-04-22,Webinar / Event,WEB_2728,Virtual_Workshop,1050.33,217869,2531,Webinar / Event,Virtual_Workshop
+967,2026-04-29,Paid Search,PAI_1276,PS_AI_Workflows,1972.69,218901,7652,Paid Search,PS_AI_Workflows
+968,2026-04-29,Paid Search,PAI_1276,PS_AI_Workflows,2106.23,223831,7796,Paid Search,PS_AI_Workflows
+969,2026-04-29,LinkedIn Paid,LIN_4802,LI_AI_Ops,1085.76,204763,1869,LinkedIn Paid,LI_AI_Ops
+970,2026-04-29,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1862.18,198032,1763,LinkedIn Paid,LI_Product_Leaders
+971,2026-04-29,Instagram Ads,PAI_9202,PSOC_Productivity,585.99,62752,875,Paid Social,PSOC_Productivity
+972,2026-04-29,Facebook Ads,PAI_9202,PSOC_Productivity,1169.69,186493,2608,Paid Social,PSOC_Productivity
+973,2026-04-29,Organic / Content,ORG_5464,Thought_Leadership,775.26,64333,1338,Organic / Content,Thought_Leadership
+974,2026-04-29,Organic / Content,ORG_5464,Thought_Leadership,544.92,117464,2394,Organic / Content,Thought_Leadership
+975,2026-04-29,Partner / Referral,PAR_7155,Partner_Agency,465.0,74965,1346,Partner / Referral,Partner_Agency
+976,2026-04-29,Partner / Referral,PAR_4158,Partner_Cloud,518.78,61459,1140,Partner / Referral,Partner_Cloud
+977,2026-04-29,Founder / Exec Network,FOU_7149,Founder_Network,254.71,42752,1034,Founder / Exec Network,Founder_Network
+978,2026-04-29,Founder / Exec Network,FOU_7149,Founder_Network,220.56,39265,1003,Founder / Exec Network,Founder_Network
+979,2026-04-29,Webinar / Event,WEB_2728,Virtual_Workshop,826.68,75768,944,Webinar / Event,Virtual_Workshop
+980,2026-04-29,Webinar / Event,WEB_7068,Webinar_AI_Native,1028.75,151543,1785,Webinar / Event,Webinar_AI_Native
+981,2026-05-06,Paid Search,PAI_1276,PS_AI_Workflows,1794.16,227004,7914,Paid Search,PS_AI_Workflows
+982,2026-05-06,Paid Search,PAI_1276,PS_AI_Workflows,2257.42,347575,12361,Paid Search,PS_AI_Workflows
+983,2026-05-06,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2014.89,439348,3915,LinkedIn Paid,LI_Product_Leaders
+984,2026-05-06,LinkedIn Paid,LIN_2201,LI_Midmarket,1555.95,335487,3088,LinkedIn Paid,LI_Midmarket
+985,2026-05-06,Paid Social,PAI_5951,PSOC_Retarget,1784.57,142850,1980,Paid Social,PSOC_Retarget
+986,2026-05-06,Paid Social,PAI_9336,psoc_ai_teams,1349.73,180909,2520,Paid Social,psoc_ai_teams
+987,2026-05-06,Organic / Content,ORG_4936,SEO_Growth,653.97,87784,1843,Organic / Content,SEO_Growth
+988,2026-05-06,Organic / Content,ORG_5464,Thought_Leadership,815.58,159149,3271,Organic / Content,Thought_Leadership
+989,2026-05-06,Partner / Referral,PAR_8676,Referral_User,652.21,96764,1761,Partner / Referral,Referral_User
+990,2026-05-06,Partner / Referral,PAR_8676,Referral_User,570.08,101436,1833,Partner / Referral,Referral_User
+991,2026-05-06,Founder / Exec Network,FOU_2721,Exec_Roundtable,228.57,33780,841,Founder / Exec Network,Exec_Roundtable
+992,2026-05-06,Founder / Exec Network,FOU_2721,Exec_Roundtable,221.15,32340,853,Founder / Exec Network,Exec_Roundtable
+993,2026-05-06,Webinar / Event,WEB_7068,Webinar_AI_Native,833.7,103360,1250,Webinar / Event,Webinar_AI_Native
+994,2026-05-06,Webinar / Event,WEB_7068,Webinar_AI_Native,1002.99,154564,1877,Webinar / Event,Webinar_AI_Native
+995,2026-05-13,Paid Search,PAI_1276,PS_AI_Workflows,1561.23,152351,5507,Paid Search,PS_AI_Workflows
+996,2026-05-13,Paid Search,PAI_5881,PS_Analytics,2315.6,251255,8895,Paid Search,PS_Analytics
+997,2026-05-13,LinkedIn Paid,LIN_2201,LI_Midmarket,1627.17,238288,2087,LinkedIn Paid,LI_Midmarket
+998,2026-05-13,LinkedIn Paid,LIN_2201,LI_Midmarket,1346.4,156694,1427,LinkedIn Paid,LI_Midmarket
+999,2026-05-13,Meta Paid,PAI_5951,psoc_retarget,1293.46,256653,3614,Paid Social,psoc_retarget
+1000,2026-05-13,Facebook Ads,PAI_9336,PSOC_AI_Teams,1643.44,200194,2816,Paid Social,PSOC_AI_Teams
+1001,2026-05-13,Organic / Content,ORG_3641,Content_AI_Work,652.98,108722,2148,Organic / Content,Content_AI_Work
+1002,2026-05-13,Organic / Content,ORG_5464,Thought_Leadership,635.92,123428,2457,Organic / Content,Thought_Leadership
+1003,2026-05-13,Partner / Referral,PAR_8676,Referral_User,615.45,88495,1516,Partner / Referral,Referral_User
+1004,2026-05-13,Partner / Referral,PAR_4158,Partner_Cloud,510.63,55538,1005,Partner / Referral,Partner_Cloud
+1005,2026-05-13,Founder / Exec Network,FOU_7149,Founder_Network,226.76,26955,686,Founder / Exec Network,Founder_Network
+1006,2026-05-13,Founder / Exec Network,FOU_2721,Exec_Roundtable,205.55,35833,895,Founder / Exec Network,Exec_Roundtable
+1007,2026-05-13,Webinar / Event,WEB_0047,Conference_Followup,949.36,182028,2192,Webinar / Event,Conference_Followup
+1008,2026-05-13,Webinar / Event,WEB_7068,Webinar_AI_Native,627.15,85466,1010,Webinar / Event,Webinar_AI_Native
+1009,2026-05-20,Paid Search,PAI_5881,PS_Analytics,2054.01,449634,15599,Paid Search,PS_Analytics
+1010,2026-05-20,Paid Search,PAI_5881,PS_Analytics,1927.16,363931,12621,Paid Search,PS_Analytics
+1011,2026-05-20,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2154.78,313151,2807,LinkedIn Paid,LI_Product_Leaders
+1012,2026-05-20,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2329.21,377762,3433,LinkedIn Paid,LI_Product_Leaders
+1013,2026-05-20,Meta Paid,PAI_9336,PSOC-AI-Teams,1745.95,321033,4443,Paid Social,PSOC_AI_Teams
+1014,2026-05-20,Paid Social,PAI_9202,PSOC_Productivity,1694.16,292970,4103,Paid Social,PSOC_Productivity
+1015,2026-05-20,Organic / Content,ORG_4936,SEO_Growth,593.0,60139,1154,Organic / Content,SEO_Growth
+1016,2026-05-20,Organic / Content,ORG_3641,Content_AI_Work,656.34,105562,2073,Organic / Content,Content_AI_Work
+1017,2026-05-20,Partner / Referral,PAR_8676,Referral_User,474.56,57782,1029,Partner / Referral,Referral_User
+1018,2026-05-20,Partner / Referral,PAR_8676,Referral_User,497.02,42428,771,Partner / Referral,Referral_User
+1019,2026-05-20,Founder / Exec Network,FOU_7149,Founder_Network,221.25,21045,533,Founder / Exec Network,Founder_Network
+1020,2026-05-20,Founder / Exec Network,FOU_2721,Exec_Roundtable,185.83,37880,936,Founder / Exec Network,Exec_Roundtable
+1021,2026-05-20,Webinar / Event,WEB_0047,Conference_Followup,936.13,125908,1504,Webinar / Event,Conference_Followup
+1022,2026-05-20,Webinar / Event,WEB_2728,Virtual_Workshop,1060.34,155632,1825,Webinar / Event,Virtual_Workshop
+1023,2026-05-27,Paid Search,PAI_1276,PS_AI_Workflows,2030.97,397619,13917,Paid Search,PS_AI_Workflows
+1024,2026-05-27,Paid Search,PAI_5881,PS_Analytics,2190.57,317311,11197,Paid Search,PS_Analytics
+1025,2026-05-27,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1691.8,152946,1429,LinkedIn Paid,LI_Product_Leaders
+1026,2026-05-27,LinkedIn Paid,LIN_2201,LI_Midmarket,2240.88,487982,4427,LinkedIn Paid,LI_Midmarket
+1027,2026-05-27,Meta Paid,PAI_9336,PSOC_AI_Teams,1120.94,119736,1611,Paid Social,PSOC_AI_Teams
+1028,2026-05-27,paid_social,PAI_9202,PSOC_Productivity,1683.73,218068,2990,Paid Social,PSOC_Productivity
+1029,2026-05-27,Organic / Content,ORG_5464,Thought_Leadership,691.78,145330,2890,Organic / Content,Thought_Leadership
+1030,2026-05-27,Organic / Content,ORG_4936,SEO_Growth,656.31,75477,1483,Organic / Content,SEO_Growth
+1031,2026-05-27,Partner / Referral,PAR_7155,Partner_Agency,588.77,108908,1879,Partner / Referral,Partner_Agency
+1032,2026-05-27,Partner / Referral,PAR_4158,Partner_Cloud,439.85,81696,1462,Partner / Referral,Partner_Cloud
+1033,2026-05-27,Founder / Exec Network,FOU_7149,Founder_Network,202.73,39041,985,Founder / Exec Network,Founder_Network
+1034,2026-05-27,Founder / Exec Network,FOU_7149,Founder_Network,198.53,32000,807,Founder / Exec Network,Founder_Network
+1035,2026-05-27,Webinar / Event,WEB_2728,Virtual_Workshop,1047.07,170255,2040,Webinar / Event,Virtual_Workshop
+1036,2026-05-27,Webinar / Event,WEB_2728,Virtual_Workshop,815.45,176911,2116,Webinar / Event,Virtual_Workshop
+1037,2026-06-03,Paid Search,PAI_1749,PS_Brand,1392.47,191517,6698,Paid Search,PS_Brand
+1038,2026-06-03,Paid Search,PAI_1749,PS_Brand,1937.81,421460,14566,Paid Search,PS_Brand
+1039,2026-06-03,LinkedIn Paid,LIN_4802,LI_AI_Ops,2112.58,199916,1817,LinkedIn Paid,LI_AI_Ops
+1040,2026-06-03,LinkedIn Paid,LIN_2201,LI_Midmarket,2296.04,498275,4476,LinkedIn Paid,LI_Midmarket
+1041,2026-06-03,Paid Social,PAI_5951,PSOC_Retarget,1981.63,332708,4639,Paid Social,PSOC_Retarget
+1042,2026-06-03,Paid Social,PAI_5951,PSOC_Retarget,1011.86,114863,1671,Paid Social,PSOC_Retarget
+1043,2026-06-03,Organic / Content,ORG_3641,Content_AI_Work,632.4,136532,2698,Organic / Content,Content_AI_Work
+1044,2026-06-03,Organic / Content,ORG_3641,Content_AI_Work,751.93,60260,1187,Organic / Content,Content_AI_Work
+1045,2026-06-03,Partner / Referral,PAR_4158,Partner_Cloud,389.6,56603,990,Partner / Referral,Partner_Cloud
+1046,2026-06-03,Partner / Referral,PAR_4158,Partner_Cloud,596.83,100851,1810,Partner / Referral,Partner_Cloud
+1047,2026-06-03,Founder / Exec Network,FOU_7149,Founder_Network,219.69,41520,1032,Founder / Exec Network,Founder_Network
+1048,2026-06-03,Founder / Exec Network,FOU_7149,Founder_Network,253.12,53006,1318,Founder / Exec Network,Founder_Network
+1049,2026-06-03,Webinar / Event,WEB_2728,Virtual_Workshop,739.45,133234,1585,Webinar / Event,Virtual_Workshop
+1050,2026-06-03,Webinar / Event,WEB_0047,Conference_Followup,1099.38,137906,1720,Webinar / Event,Conference_Followup
+1051,2026-06-10,Paid Search,PAI_1276,PS_AI_Workflows,1754.11,315630,10957,Paid Search,PS_AI_Workflows
+1052,2026-06-10,Paid Search,PAI_1749,PS_Brand,1999.43,187411,6684,Paid Search,PS_Brand
+1053,2026-06-10,LinkedIn Paid,LIN_4802,LI_AI_Ops,2391.52,451440,4111,LinkedIn Paid,LI_AI_Ops
+1054,2026-06-10,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1707.03,216056,1927,LinkedIn Paid,LI_Product_Leaders
+1055,2026-06-10,paid_social,PAI_9202,PSOC_Productivity,1045.7,176627,2479,Paid Social,PSOC_Productivity
+1056,2026-06-10,Facebook Ads,PAI_9336,PSOC_AI_Teams,1936.71,409045,5784,Paid Social,PSOC_AI_Teams
+1057,2026-06-10,Organic / Content,ORG_4936,SEO_Growth,647.47,129279,2733,Organic / Content,SEO_Growth
+1058,2026-06-10,Organic / Content,ORG_4936,SEO_Growth,635.98,101475,2065,Organic / Content,SEO_Growth
+1059,2026-06-10,Partner / Referral,PAR_4158,Partner_Cloud,593.88,127075,2238,Partner / Referral,Partner_Cloud
+1060,2026-06-10,Partner / Referral,PAR_7155,Partner_Agency,501.72,71073,1256,Partner / Referral,Partner_Agency
+1061,2026-06-10,Founder / Exec Network,FOU_2721,Exec_Roundtable,265.5,32590,832,Founder / Exec Network,Exec_Roundtable
+1062,2026-06-10,Founder / Exec Network,FOU_2721,Exec_Roundtable,227.05,28248,726,Founder / Exec Network,Exec_Roundtable
+1063,2026-06-10,Webinar / Event,WEB_2728,Virtual_Workshop,658.81,112001,1403,Webinar / Event,Virtual_Workshop
+1064,2026-06-10,Webinar / Event,WEB_2728,Virtual_Workshop,739.25,64554,846,Webinar / Event,Virtual_Workshop
+1065,2026-06-17,Paid Search,PAI_5881,PS_Analytics,3021.77,323116,11294,Paid Search,PS_Analytics
+1066,2026-06-17,Paid Search,PAI_1276,PS_AI_Workflows,1955.2,223120,7764,Paid Search,PS_AI_Workflows
+1067,2026-06-17,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1684.92,190344,1705,LinkedIn Paid,LI_Product_Leaders
+1068,2026-06-17,LinkedIn Paid,LIN_2201,LI_Midmarket,1981.73,365920,3298,LinkedIn Paid,LI_Midmarket
+1069,2026-06-17,Meta Paid,PAI_5951,PSOC_Retarget,1813.82,290328,4022,Paid Social,PSOC_Retarget
+1070,2026-06-17,Paid Social,PAI_9202,PSOC_Productivity,1496.02,296412,4273,Paid Social,PSOC_Productivity
+1071,2026-06-17,Organic / Content,ORG_5464,Thought_Leadership,731.21,62957,1250,Organic / Content,Thought_Leadership
+1072,2026-06-17,Organic / Content,ORG_5464,Thought_Leadership,726.82,68341,1417,Organic / Content,Thought_Leadership
+1073,2026-06-17,Partner / Referral,PAR_8676,Referral_User,599.16,102665,1834,Partner / Referral,Referral_User
+1074,2026-06-17,Partner / Referral,PAR_7155,Partner_Agency,586.17,114224,2062,Partner / Referral,Partner_Agency
+1075,2026-06-17,Founder / Exec Network,FOU_2721,Exec_Roundtable,251.82,35075,828,Founder / Exec Network,Exec_Roundtable
+1076,2026-06-17,Founder / Exec Network,FOU_2721,Exec_Roundtable,266.04,56698,1341,Founder / Exec Network,Exec_Roundtable
+1077,2026-06-17,Webinar / Event,WEB_2728,Virtual_Workshop,1103.12,156274,1904,Webinar / Event,Virtual_Workshop
+1078,2026-06-17,Webinar / Event,WEB_0047,Conference_Followup,818.74,86851,1013,Webinar / Event,Conference_Followup
+1079,2026-06-24,Paid Search,PAI_1749,PS_Brand,2229.29,357643,12382,Paid Search,PS_Brand
+1080,2026-06-24,Paid Search,PAI_5881,PS_Analytics,1678.69,232686,8187,Paid Search,PS_Analytics
+1081,2026-06-24,LinkedIn Paid,LIN_2201,LI_Midmarket,2028.33,252935,2369,LinkedIn Paid,LI_Midmarket
+1082,2026-06-24,LinkedIn Paid,LIN_2201,LI_Midmarket,1567.6,322522,2905,LinkedIn Paid,LI_Midmarket
+1083,2026-06-24,Facebook Ads,PAI_5951,PSOC_Retarget,2208.55,283461,3940,Paid Social,PSOC_Retarget
+1084,2026-06-24,Paid Social,PAI_9336,PSOC_AI_Teams,1394.62,166582,2387,Paid Social,PSOC_AI_Teams
+1085,2026-06-24,Organic / Content,ORG_4936,SEO_Growth,643.6,96647,1913,Organic / Content,SEO_Growth
+1086,2026-06-24,Organic / Content,ORG_3641,Content_AI_Work,652.75,125393,2506,Organic / Content,Content_AI_Work
+1087,2026-06-24,Partner / Referral,PAR_4158,Partner_Cloud,577.22,70933,1270,Partner / Referral,Partner_Cloud
+1088,2026-06-24,Partner / Referral,PAR_8676,Referral_User,648.15,120807,2179,Partner / Referral,Referral_User
+1089,2026-06-24,Founder / Exec Network,FOU_2721,Exec_Roundtable,204.85,44396,1111,Founder / Exec Network,Exec_Roundtable
+1090,2026-06-24,Founder / Exec Network,FOU_7149,Founder_Network,234.46,19109,500,Founder / Exec Network,Founder_Network
+1091,2026-06-24,Webinar / Event,WEB_7068,Webinar_AI_Native,837.24,149348,1821,Webinar / Event,Webinar_AI_Native
+1092,2026-06-24,Webinar / Event,WEB_0047,Conference_Followup,931.84,143852,1706,Webinar / Event,Conference_Followup
+1093,2026-07-01,Paid Search,PAI_5881,PS_Analytics,2390.36,211166,7232,Paid Search,PS_Analytics
+1094,2026-07-01,Paid Search,PAI_1749,PS_Brand,2304.41,299532,10574,Paid Search,PS_Brand
+1095,2026-07-01,LinkedIn Paid,LIN_2201,LI_Midmarket,1879.43,220347,2096,LinkedIn Paid,LI_Midmarket
+1096,2026-07-01,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2575.11,518848,4747,LinkedIn Paid,LI_Product_Leaders
+1097,2026-07-01,paid_social,PAI_5951,PSOC_Retarget,1778.33,276588,3982,Paid Social,PSOC_Retarget
+1098,2026-07-01,paid_social,PAI_9336,PSOC_AI_Teams,1756.76,361990,5055,Paid Social,PSOC_AI_Teams
+1099,2026-07-01,Organic / Content,ORG_5464,Thought_Leadership,769.58,129682,2634,Organic / Content,Thought_Leadership
+1100,2026-07-01,Organic / Content,ORG_3641,Content_AI_Work,726.53,122557,2500,Organic / Content,Content_AI_Work
+1101,2026-07-01,Partner / Referral,PAR_7155,Partner_Agency,586.12,48641,896,Partner / Referral,Partner_Agency
+1102,2026-07-01,Partner / Referral,PAR_7155,Partner_Agency,691.6,74302,1377,Partner / Referral,Partner_Agency
+1103,2026-07-01,Founder / Exec Network,FOU_7149,Founder_Network,252.93,38763,989,Founder / Exec Network,Founder_Network
+1104,2026-07-01,Founder / Exec Network,FOU_7149,Founder_Network,222.02,35463,868,Founder / Exec Network,Founder_Network
+1105,2026-07-01,Webinar / Event,WEB_7068,Webinar_AI_Native,1100.44,155264,1866,Webinar / Event,Webinar_AI_Native
+1106,2026-07-01,Webinar / Event,WEB_7068,Webinar_AI_Native,959.52,202067,2321,Webinar / Event,Webinar_AI_Native
+1107,2026-07-08,Paid Search,PAI_5881,PS_Analytics,1208.03,166592,5756,Paid Search,PS_Analytics
+1108,2026-07-08,Paid Search,PAI_1276,PS_AI_Workflows,2467.93,416283,14651,Paid Search,PS_AI_Workflows
+1109,2026-07-08,LinkedIn Paid,LIN_2201,LI_Midmarket,2079.81,377277,3510,LinkedIn Paid,LI_Midmarket
+1110,2026-07-08,LinkedIn Paid,LIN_2201,LI_Midmarket,1987.22,325350,2941,LinkedIn Paid,LI_Midmarket
+1111,2026-07-08,Meta Paid,PAI_5951,PSOC_Retarget,1671.93,152704,2181,Paid Social,PSOC_Retarget
+1112,2026-07-08,paid_social,PAI_5951,PSOC_Retarget,1048.53,226752,3207,Paid Social,PSOC_Retarget
+1113,2026-07-08,Organic / Content,ORG_3641,Content_AI_Work,825.65,154779,3043,Organic / Content,Content_AI_Work
+1114,2026-07-08,Organic / Content,ORG_3641,Content_AI_Work,741.58,105592,2077,Organic / Content,Content_AI_Work
+1115,2026-07-08,Partner / Referral,PAR_4158,Partner_Cloud,472.03,72515,1367,Partner / Referral,Partner_Cloud
+1116,2026-07-08,Partner / Referral,PAR_4158,Partner_Cloud,596.75,120260,2101,Partner / Referral,Partner_Cloud
+1117,2026-07-08,Founder / Exec Network,FOU_7149,Founder_Network,202.43,30134,754,Founder / Exec Network,Founder_Network
+1118,2026-07-08,Founder / Exec Network,FOU_2721,Exec_Roundtable,197.28,33057,840,Founder / Exec Network,Exec_Roundtable
+1119,2026-07-08,Webinar / Event,WEB_0047,Conference_Followup,909.59,84590,1031,Webinar / Event,Conference_Followup
+1120,2026-07-08,Webinar / Event,WEB_0047,Conference_Followup,1244.43,218637,2552,Webinar / Event,Conference_Followup
+1121,2026-07-15,Paid Search,PAI_5881,PS_Analytics,2019.99,183869,6270,Paid Search,PS_Analytics
+1122,2026-07-15,Paid Search,PAI_1749,PS_Brand,2364.76,282920,9813,Paid Search,PS_Brand
+1123,2026-07-15,LinkedIn Paid,LIN_2201,LI_Midmarket,1242.19,267252,2397,LinkedIn Paid,LI_Midmarket
+1124,2026-07-15,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2023.55,294804,2666,LinkedIn Paid,LI_Product_Leaders
+1125,2026-07-15,paid_social,PAI_9202,psoc_productivity,2476.67,393086,5538,Paid Social,psoc_productivity
+1126,2026-07-15,Facebook Ads,PAI_5951,psoc_retarget,1853.17,260806,3613,Paid Social,psoc_retarget
+1127,2026-07-15,Organic / Content,ORG_5464,Thought_Leadership,639.33,89551,1804,Organic / Content,Thought_Leadership
+1128,2026-07-15,Organic / Content,ORG_4936,SEO_Growth,730.88,134176,2653,Organic / Content,SEO_Growth
+1129,2026-07-15,Partner / Referral,PAR_7155,Partner_Agency,474.22,94937,1733,Partner / Referral,Partner_Agency
+1130,2026-07-15,Partner / Referral,PAR_4158,Partner_Cloud,660.6,127200,2287,Partner / Referral,Partner_Cloud
+1131,2026-07-15,Founder / Exec Network,FOU_2721,Exec_Roundtable,214.61,44255,1128,Founder / Exec Network,Exec_Roundtable
+1132,2026-07-15,Founder / Exec Network,FOU_2721,Exec_Roundtable,194.94,23021,597,Founder / Exec Network,Exec_Roundtable
+1133,2026-07-15,Webinar / Event,WEB_0047,Conference_Followup,845.63,73867,902,Webinar / Event,Conference_Followup
+1134,2026-07-15,Webinar / Event,WEB_2728,Virtual_Workshop,985.25,82077,999,Webinar / Event,Virtual_Workshop
+1135,2026-07-22,Paid Search,PAI_5881,PS_Analytics,2520.29,529530,18486,Paid Search,PS_Analytics
+1136,2026-07-22,Paid Search,PAI_1749,PS_Brand,2222.14,387253,13573,Paid Search,PS_Brand
+1137,2026-07-22,LinkedIn Paid,LIN_2201,LI_Midmarket,1737.24,208013,1866,LinkedIn Paid,LI_Midmarket
+1138,2026-07-22,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1486.53,182274,1541,LinkedIn Paid,LI_Product_Leaders
+1139,2026-07-22,Facebook Ads,PAI_9336,PSOC_AI_Teams,1535.34,148848,2121,Paid Social,PSOC_AI_Teams
+1140,2026-07-22,paid_social,PAI_9202,PSOC_Productivity,1146.94,159772,2313,Paid Social,PSOC_Productivity
+1141,2026-07-22,Organic / Content,ORG_4936,SEO_Growth,692.76,79865,1637,Organic / Content,SEO_Growth
+1142,2026-07-22,Organic / Content,ORG_5464,Thought_Leadership,740.42,113275,2302,Organic / Content,Thought_Leadership
+1143,2026-07-22,Partner / Referral,PAR_8676,Referral_User,576.22,114446,2132,Partner / Referral,Referral_User
+1144,2026-07-22,Partner / Referral,PAR_8676,Referral_User,576.12,66565,1157,Partner / Referral,Referral_User
+1145,2026-07-22,Founder / Exec Network,FOU_2721,Exec_Roundtable,207.38,40800,1015,Founder / Exec Network,Exec_Roundtable
+1146,2026-07-22,Founder / Exec Network,FOU_7149,Founder_Network,245.18,36533,945,Founder / Exec Network,Founder_Network
+1147,2026-07-22,Webinar / Event,WEB_7068,Webinar_AI_Native,846.01,93863,1140,Webinar / Event,Webinar_AI_Native
+1148,2026-07-22,Webinar / Event,WEB_2728,Virtual_Workshop,1244.8,170142,2061,Webinar / Event,Virtual_Workshop
+1149,2026-07-29,Paid Search,PAI_1749,PS_Brand,2051.97,198504,6796,Paid Search,PS_Brand
+1150,2026-07-29,Paid Search,PAI_5881,PS_Analytics,2239.37,278804,9837,Paid Search,PS_Analytics
+1151,2026-07-29,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1688.5,252846,2277,LinkedIn Paid,LI_Product_Leaders
+1152,2026-07-29,LinkedIn Paid,LIN_2201,LI_Midmarket,2056.74,278689,2470,LinkedIn Paid,LI_Midmarket
+1153,2026-07-29,Facebook Ads,PAI_5951,PSOC_Retarget,1669.7,173656,2455,Paid Social,PSOC_Retarget
+1154,2026-07-29,Instagram Ads,PAI_5951,psoc_retarget,1121.34,125971,1792,Paid Social,psoc_retarget
+1155,2026-07-29,Organic / Content,ORG_4936,SEO_Growth,716.06,137777,2756,Organic / Content,SEO_Growth
+1156,2026-07-29,Organic / Content,ORG_3641,Content_AI_Work,779.21,167784,3267,Organic / Content,Content_AI_Work
+1157,2026-07-29,Partner / Referral,PAR_7155,Partner_Agency,601.37,95563,1684,Partner / Referral,Partner_Agency
+1158,2026-07-29,Partner / Referral,PAR_4158,Partner_Cloud,557.39,78984,1394,Partner / Referral,Partner_Cloud
+1159,2026-07-29,Founder / Exec Network,FOU_7149,Founder_Network,227.84,48770,1178,Founder / Exec Network,Founder_Network
+1160,2026-07-29,Founder / Exec Network,FOU_7149,Founder_Network,276.4,51257,1279,Founder / Exec Network,Founder_Network
+1161,2026-07-29,Webinar / Event,WEB_0047,Conference_Followup,663.74,53523,643,Webinar / Event,Conference_Followup
+1162,2026-07-29,Webinar / Event,WEB_7068,Webinar_AI_Native,918.27,98376,1170,Webinar / Event,Webinar_AI_Native
+1163,2026-08-05,Paid Search,PAI_1749,PS_Brand,1986.17,434902,15145,Paid Search,PS_Brand
+1164,2026-08-05,Paid Search,PAI_5881,PS_Analytics,2109.97,312223,11112,Paid Search,PS_Analytics
+1165,2026-08-05,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1901.81,152180,1300,LinkedIn Paid,LI_Product_Leaders
+1166,2026-08-05,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1595.8,238656,2180,LinkedIn Paid,LI_Product_Leaders
+1167,2026-08-05,Meta Paid,PAI_9336,PSOC_AI_Teams,1603.88,214691,3033,Paid Social,PSOC_AI_Teams
+1168,2026-08-05,paid_social,PAI_9336,PSOC_AI_Teams,860.3,139080,1856,Paid Social,PSOC_AI_Teams
+1169,2026-08-05,Organic / Content,ORG_3641,Content_AI_Work,746.03,163274,3318,Organic / Content,Content_AI_Work
+1170,2026-08-05,Organic / Content,ORG_4936,SEO_Growth,855.08,112334,2212,Organic / Content,SEO_Growth
+1171,2026-08-05,Partner / Referral,PAR_7155,Partner_Agency,517.74,99822,1809,Partner / Referral,Partner_Agency
+1172,2026-08-05,Partner / Referral,PAR_4158,Partner_Cloud,524.11,48859,901,Partner / Referral,Partner_Cloud
+1173,2026-08-05,Founder / Exec Network,FOU_7149,Founder_Network,218.87,26306,663,Founder / Exec Network,Founder_Network
+1174,2026-08-05,Founder / Exec Network,FOU_2721,Exec_Roundtable,208.85,32707,869,Founder / Exec Network,Exec_Roundtable
+1175,2026-08-05,Webinar / Event,WEB_0047,Conference_Followup,1091.11,189918,2309,Webinar / Event,Conference_Followup
+1176,2026-08-05,Webinar / Event,WEB_0047,Conference_Followup,1016.27,194678,2389,Webinar / Event,Conference_Followup
+1177,2026-08-12,Paid Search,PAI_1276,PS_AI_Workflows,2251.61,215739,7641,Paid Search,PS_AI_Workflows
+1178,2026-08-12,Paid Search,PAI_1276,PS_AI_Workflows,1918.75,260448,9021,Paid Search,PS_AI_Workflows
+1179,2026-08-12,LinkedIn Paid,LIN_4802,LI_AI_Ops,2741.59,504702,4560,LinkedIn Paid,LI_AI_Ops
+1180,2026-08-12,LinkedIn Paid,LIN_4802,LI_AI_Ops,2226.18,424584,3793,LinkedIn Paid,LI_AI_Ops
+1181,2026-08-12,Instagram Ads,PAI_9336,PSOC_AI_Teams,1482.1,258507,3563,Paid Social,PSOC_AI_Teams
+1182,2026-08-12,Paid Social,PAI_5951,PSOC_Retarget,2072.45,403611,5604,Paid Social,PSOC_Retarget
+1183,2026-08-12,Organic / Content,ORG_3641,Content_AI_Work,723.02,150553,2989,Organic / Content,Content_AI_Work
+1184,2026-08-12,Organic / Content,ORG_3641,Content_AI_Work,662.28,118007,2345,Organic / Content,Content_AI_Work
+1185,2026-08-12,Partner / Referral,PAR_8676,Referral_User,875.07,73832,1253,Partner / Referral,Referral_User
+1186,2026-08-12,Partner / Referral,PAR_7155,Partner_Agency,404.0,46956,832,Partner / Referral,Partner_Agency
+1187,2026-08-12,Founder / Exec Network,FOU_7149,Founder_Network,211.68,43739,1149,Founder / Exec Network,Founder_Network
+1188,2026-08-12,Founder / Exec Network,FOU_7149,Founder_Network,218.14,26170,673,Founder / Exec Network,Founder_Network
+1189,2026-08-12,Webinar / Event,WEB_2728,Virtual_Workshop,856.87,156236,1873,Webinar / Event,Virtual_Workshop
+1190,2026-08-12,Webinar / Event,WEB_7068,Webinar_AI_Native,1108.58,135482,1580,Webinar / Event,Webinar_AI_Native
+1191,2026-08-19,Paid Search,PAI_1276,PS_AI_Workflows,2170.78,470840,16412,Paid Search,PS_AI_Workflows
+1192,2026-08-19,Paid Search,PAI_1276,PS_AI_Workflows,2151.63,402924,14031,Paid Search,PS_AI_Workflows
+1193,2026-08-19,LinkedIn Paid,LIN_2201,LI_Midmarket,2416.85,525747,4769,LinkedIn Paid,LI_Midmarket
+1194,2026-08-19,LinkedIn Paid,LIN_2201,LI_Midmarket,1345.45,212181,1923,LinkedIn Paid,LI_Midmarket
+1195,2026-08-19,Meta Paid,PAI_9202,PSOC_Productivity,1079.25,150896,2214,Paid Social,PSOC_Productivity
+1196,2026-08-19,paid_social,PAI_5951,PSOC_Retarget,1316.07,111529,1504,Paid Social,PSOC_Retarget
+1197,2026-08-19,Organic / Content,ORG_5464,Thought_Leadership,630.53,111553,2282,Organic / Content,Thought_Leadership
+1198,2026-08-19,Organic / Content,ORG_5464,Thought_Leadership,665.79,118676,2350,Organic / Content,Thought_Leadership
+1199,2026-08-19,Partner / Referral,PAR_7155,Partner_Agency,489.59,70606,1281,Partner / Referral,Partner_Agency
+1200,2026-08-19,Partner / Referral,PAR_4158,Partner_Cloud,488.97,42490,809,Partner / Referral,Partner_Cloud
+1201,2026-08-19,Founder / Exec Network,FOU_7149,Founder_Network,225.17,43590,1132,Founder / Exec Network,Founder_Network
+1202,2026-08-19,Founder / Exec Network,FOU_7149,Founder_Network,246.74,50855,1223,Founder / Exec Network,Founder_Network
+1203,2026-08-19,Webinar / Event,WEB_7068,Webinar_AI_Native,1186.94,118914,1454,Webinar / Event,Webinar_AI_Native
+1204,2026-08-19,Webinar / Event,WEB_7068,Webinar_AI_Native,856.97,126975,1563,Webinar / Event,Webinar_AI_Native
+1205,2026-08-26,Paid Search,PAI_5881,PS_Analytics,2620.47,485712,17196,Paid Search,PS_Analytics
+1206,2026-08-26,Paid Search,PAI_1276,PS_AI_Workflows,1628.36,246627,8673,Paid Search,PS_AI_Workflows
+1207,2026-08-26,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2318.7,224544,2204,LinkedIn Paid,LI_Product_Leaders
+1208,2026-08-26,LinkedIn Paid,LIN_4802,LI_AI_Ops,1742.35,318195,2781,LinkedIn Paid,LI_AI_Ops
+1209,2026-08-26,Meta Paid,PAI_9336,PSOC_AI_Teams,1249.78,201521,2879,Paid Social,PSOC_AI_Teams
+1210,2026-08-26,Instagram Ads,PAI_5951,PSOC_Retarget,1665.66,349834,4937,Paid Social,PSOC_Retarget
+1211,2026-08-26,Organic / Content,ORG_4936,SEO_Growth,787.35,103143,2055,Organic / Content,SEO_Growth
+1212,2026-08-26,Organic / Content,ORG_3641,Content_AI_Work,719.55,100658,1949,Organic / Content,Content_AI_Work
+1213,2026-08-26,Partner / Referral,PAR_7155,Partner_Agency,545.59,102943,1900,Partner / Referral,Partner_Agency
+1214,2026-08-26,Partner / Referral,PAR_8676,Referral_User,434.69,49822,892,Partner / Referral,Referral_User
+1215,2026-08-26,Founder / Exec Network,FOU_2721,Exec_Roundtable,238.9,23271,556,Founder / Exec Network,Exec_Roundtable
+1216,2026-08-26,Founder / Exec Network,FOU_7149,Founder_Network,216.6,27974,688,Founder / Exec Network,Founder_Network
+1217,2026-08-26,Webinar / Event,WEB_0047,Conference_Followup,942.63,154311,1924,Webinar / Event,Conference_Followup
+1218,2026-08-26,Webinar / Event,WEB_2728,Virtual_Workshop,1223.2,219165,2648,Webinar / Event,Virtual_Workshop
+1219,2026-09-02,Paid Search,PAI_5881,PS_Analytics,1277.58,152534,5371,Paid Search,PS_Analytics
+1220,2026-09-02,Paid Search,PAI_5881,PS_Analytics,2117.38,327172,11471,Paid Search,PS_Analytics
+1221,2026-09-02,LinkedIn Paid,LIN_2201,LI_Midmarket,2324.17,306488,2884,LinkedIn Paid,LI_Midmarket
+1222,2026-09-02,LinkedIn Paid,LIN_4802,LI_AI_Ops,1938.76,368362,3308,LinkedIn Paid,LI_AI_Ops
+1223,2026-09-02,Paid Social,PAI_9202,PSOC_Productivity,1997.97,408396,5826,Paid Social,PSOC_Productivity
+1224,2026-09-02,Paid Social,PAI_5951,PSOC_Retarget,1463.05,252670,3475,Paid Social,PSOC_Retarget
+1225,2026-09-02,Organic / Content,ORG_3641,Content_AI_Work,707.59,122697,2511,Organic / Content,Content_AI_Work
+1226,2026-09-02,Organic / Content,ORG_4936,SEO_Growth,550.09,82008,1649,Organic / Content,SEO_Growth
+1227,2026-09-02,Partner / Referral,PAR_7155,Partner_Agency,538.11,98154,1742,Partner / Referral,Partner_Agency
+1228,2026-09-02,Partner / Referral,PAR_7155,Partner_Agency,577.83,106362,1905,Partner / Referral,Partner_Agency
+1229,2026-09-02,Founder / Exec Network,FOU_2721,Exec_Roundtable,214.16,24573,654,Founder / Exec Network,Exec_Roundtable
+1230,2026-09-02,Founder / Exec Network,FOU_7149,Founder_Network,207.55,24364,636,Founder / Exec Network,Founder_Network
+1231,2026-09-02,Webinar / Event,WEB_7068,Webinar_AI_Native,1120.38,127984,1564,Webinar / Event,Webinar_AI_Native
+1232,2026-09-02,Webinar / Event,WEB_7068,Webinar_AI_Native,956.71,187345,2139,Webinar / Event,Webinar_AI_Native
+1233,2026-09-09,Paid Search,PAI_5881,PS_Analytics,2291.79,277392,9811,Paid Search,PS_Analytics
+1234,2026-09-09,Paid Search,PAI_1749,PS_Brand,2443.63,453215,15821,Paid Search,PS_Brand
+1235,2026-09-09,LinkedIn Paid,LIN_2201,LI_Midmarket,1819.67,186549,1686,LinkedIn Paid,LI_Midmarket
+1236,2026-09-09,LinkedIn Paid,LIN_8155,LI_Product_Leaders,2073.77,370325,3276,LinkedIn Paid,LI_Product_Leaders
+1237,2026-09-09,Meta Paid,PAI_9336,PSOC_AI_Teams,1097.21,124598,1730,Paid Social,PSOC_AI_Teams
+1238,2026-09-09,Instagram Ads,PAI_9202,PSOC_Productivity,656.08,117370,1624,Paid Social,PSOC_Productivity
+1239,2026-09-09,Organic / Content,ORG_4936,SEO_Growth,776.38,74789,1469,Organic / Content,SEO_Growth
+1240,2026-09-09,Organic / Content,ORG_4936,SEO_Growth,839.49,172262,3465,Organic / Content,SEO_Growth
+1241,2026-09-09,Partner / Referral,PAR_7155,Partner_Agency,602.25,113516,2029,Partner / Referral,Partner_Agency
+1242,2026-09-09,Partner / Referral,PAR_4158,Partner_Cloud,474.38,63666,1118,Partner / Referral,Partner_Cloud
+1243,2026-09-09,Founder / Exec Network,FOU_2721,Exec_Roundtable,201.86,16965,442,Founder / Exec Network,Exec_Roundtable
+1244,2026-09-09,Founder / Exec Network,FOU_7149,Founder_Network,237.65,26130,676,Founder / Exec Network,Founder_Network
+1245,2026-09-09,Webinar / Event,WEB_7068,Webinar_AI_Native,796.38,119273,1425,Webinar / Event,Webinar_AI_Native
+1246,2026-09-09,Webinar / Event,WEB_7068,Webinar_AI_Native,757.01,94145,1152,Webinar / Event,Webinar_AI_Native
+1247,2026-09-16,Paid Search,PAI_1276,PS_AI_Workflows,1419.79,280011,9698,Paid Search,PS_AI_Workflows
+1248,2026-09-16,Paid Search,PAI_5881,PS_Analytics,3359.03,310463,10943,Paid Search,PS_Analytics
+1249,2026-09-16,LinkedIn Paid,LIN_4802,LI_AI_Ops,1602.38,162932,1477,LinkedIn Paid,LI_AI_Ops
+1250,2026-09-16,LinkedIn Paid,LIN_2201,LI_Midmarket,684.2,95706,846,LinkedIn Paid,LI_Midmarket
+1251,2026-09-16,paid_social,PAI_9336,PSOC_AI_Teams,1457.47,149221,2129,Paid Social,PSOC_AI_Teams
+1252,2026-09-16,Facebook Ads,PAI_9202,PSOC_Productivity,1520.33,180221,2593,Paid Social,PSOC_Productivity
+1253,2026-09-16,Organic / Content,ORG_5464,Thought_Leadership,663.43,123709,2348,Organic / Content,Thought_Leadership
+1254,2026-09-16,Organic / Content,ORG_5464,Thought_Leadership,736.01,129864,2572,Organic / Content,Thought_Leadership
+1255,2026-09-16,Partner / Referral,PAR_8676,Referral_User,552.47,79397,1452,Partner / Referral,Referral_User
+1256,2026-09-16,Partner / Referral,PAR_4158,Partner_Cloud,716.52,149276,2680,Partner / Referral,Partner_Cloud
+1257,2026-09-16,Founder / Exec Network,FOU_2721,Exec_Roundtable,236.55,39703,1006,Founder / Exec Network,Exec_Roundtable
+1258,2026-09-16,Founder / Exec Network,FOU_2721,Exec_Roundtable,223.43,36613,919,Founder / Exec Network,Exec_Roundtable
+1259,2026-09-16,Webinar / Event,WEB_2728,Virtual_Workshop,677.44,56598,688,Webinar / Event,Virtual_Workshop
+1260,2026-09-16,Webinar / Event,WEB_0047,Conference_Followup,1037.4,85719,1007,Webinar / Event,Conference_Followup
+1261,2026-09-23,Paid Search,PAI_1276,PS_AI_Workflows,2323.39,333404,11742,Paid Search,PS_AI_Workflows
+1262,2026-09-23,Paid Search,PAI_5881,PS_Analytics,2870.28,477251,16596,Paid Search,PS_Analytics
+1263,2026-09-23,LinkedIn Paid,LIN_2201,LI_Midmarket,2562.41,440562,3995,LinkedIn Paid,LI_Midmarket
+1264,2026-09-23,LinkedIn Paid,LIN_2201,LI_Midmarket,1930.59,347763,3112,LinkedIn Paid,LI_Midmarket
+1265,2026-09-23,Instagram Ads,PAI_9202,PSOC-Productivity,1756.01,183352,2621,Paid Social,PSOC_Productivity
+1266,2026-09-23,Instagram Ads,PAI_5951,PSOC_Retarget,672.9,138819,2029,Paid Social,PSOC_Retarget
+1267,2026-09-23,Organic / Content,ORG_3641,Content_AI_Work,583.77,60442,1214,Organic / Content,Content_AI_Work
+1268,2026-09-23,Organic / Content,ORG_4936,SEO_Growth,646.45,77021,1480,Organic / Content,SEO_Growth
+1269,2026-09-23,Partner / Referral,PAR_4158,Partner_Cloud,721.11,150470,2659,Partner / Referral,Partner_Cloud
+1270,2026-09-23,Partner / Referral,PAR_7155,Partner_Agency,583.02,116088,2078,Partner / Referral,Partner_Agency
+1271,2026-09-23,Founder / Exec Network,FOU_7149,Founder_Network,248.61,42108,1054,Founder / Exec Network,Founder_Network
+1272,2026-09-23,Founder / Exec Network,FOU_7149,Founder_Network,216.99,36345,917,Founder / Exec Network,Founder_Network
+1273,2026-09-23,Webinar / Event,WEB_2728,Virtual_Workshop,1189.89,259650,3082,Webinar / Event,Virtual_Workshop
+1274,2026-09-23,Webinar / Event,WEB_2728,Virtual_Workshop,781.22,137059,1694,Webinar / Event,Virtual_Workshop
+1275,2026-09-30,Paid Search,PAI_5881,PS_Analytics,2167.68,343014,11947,Paid Search,PS_Analytics
+1276,2026-09-30,Paid Search,PAI_1749,PS_Brand,2695.9,442498,15382,Paid Search,PS_Brand
+1277,2026-09-30,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1850.09,392433,3653,LinkedIn Paid,LI_Product_Leaders
+1278,2026-09-30,LinkedIn Paid,LIN_8155,LI_Product_Leaders,1576.4,180818,1632,LinkedIn Paid,LI_Product_Leaders
+1279,2026-09-30,Instagram Ads,PAI_9336,PSOC_AI_Teams,2096.69,324201,4528,Paid Social,PSOC_AI_Teams
+1280,2026-09-30,Paid Social,PAI_9336,PSOC-AI-Teams,1572.01,213796,2990,Paid Social,PSOC_AI_Teams
+1281,2026-09-30,Organic / Content,ORG_3641,Content_AI_Work,679.47,80705,1638,Organic / Content,Content_AI_Work
+1282,2026-09-30,Organic / Content,ORG_3641,Content_AI_Work,787.52,113573,2194,Organic / Content,Content_AI_Work
+1283,2026-09-30,Partner / Referral,PAR_8676,Referral_User,620.6,117942,2162,Partner / Referral,Referral_User
+1284,2026-09-30,Partner / Referral,PAR_8676,Referral_User,610.53,84249,1471,Partner / Referral,Referral_User
+1285,2026-09-30,Founder / Exec Network,FOU_7149,Founder_Network,199.14,21289,547,Founder / Exec Network,Founder_Network
+1286,2026-09-30,Founder / Exec Network,FOU_2721,Exec_Roundtable,182.57,33062,847,Founder / Exec Network,Exec_Roundtable
+1287,2026-09-30,Webinar / Event,WEB_0047,Conference_Followup,1149.38,181231,2211,Webinar / Event,Conference_Followup
+1288,2026-09-30,Webinar / Event,WEB_7068,Webinar_AI_Native,1144.97,223383,2740,Webinar / Event,Webinar_AI_Native
