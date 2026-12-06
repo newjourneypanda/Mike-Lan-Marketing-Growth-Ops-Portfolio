@@ -1,4 +1,4 @@
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([YOUR_ACTUAL_STREAMLIT_URL](https://mike-lan-marketing-growth-analytics.streamlit.app/))
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://mike-lan-marketing-growth-analytics.streamlit.app/])
 
 # 04 — Executive Growth Dashboard
 
