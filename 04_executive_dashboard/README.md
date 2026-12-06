@@ -1,3 +1,5 @@
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([YOUR_ACTUAL_STREAMLIT_URL](https://mike-lan-marketing-growth-analytics.streamlit.app/))
+
 # 04 — Executive Growth Dashboard
 
 A Streamlit dashboard tying together three analytical layers of a synthetic B2B SaaS business:
