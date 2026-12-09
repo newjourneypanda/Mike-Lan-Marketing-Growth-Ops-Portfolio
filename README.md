@@ -1,15 +1,17 @@
 # B2B SaaS Growth & Marketing Operations Portfolio — Mike Lan
 
 A synthetic, reproducible B2B SaaS environment demonstrating how marketing, product, and lifecycle data can be transformed into decision support for growth.
+Click the badge below to jump straight into the dashboard
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://mike-lan-marketing-growth-analytics.streamlit.app)
 
 ## Projects
 
 | Project | Core question | Main skills |
 |---|---|---|
-| 01 — Channel Performance | Which channels produce valuable customers efficiently? | channel economics, attribution, CAC, ROAS |
-| 02 — Funnel & Activation | Which early behaviors predict value realization and paid conversion? | funnel analytics, time-to-value, activation |
-| 03 — Lifecycle & Retention | Where do customers retain, expand, or churn? | cohort retention, GRR/NRR, lifecycle segmentation |
-| 04 — Executive Dashboard | How should leaders monitor growth health? | KPI design, Streamlit, decision support |
+| [01 — Channel Performance](01_channel_performance/) | Which channels produce valuable customers efficiently? | channel economics, attribution, CAC, ROAS |
+| [02 — Funnel & Activation](02_growth_funnel_activation/) | Which early behaviors predict value realization and paid conversion? | funnel analytics, time-to-value, activation |
+| [03 — Lifecycle & Retention](03_lifecycle_retention/) | Where do customers retain, expand, or churn? | cohort retention, GRR/NRR, lifecycle segmentation |
+| [04 — Executive Dashboard](04_executive_dashboard/) | How should leaders monitor growth health? | KPI design, Streamlit, decision support |
 
 ## Shared funnel
 
